@@ -1,0 +1,1252 @@
+{
+ "halls": {
+  "box10x4x3w50": {
+   "note": "Geant4, neutron fluence by track length in a 50-51 cm shell around the converter, per beam electron, with and without a concrete hall. Flips use the same sigma(E) as rate_calc.py, at 30 nC per pulse. Values are [mean, standard error between seeds].",
+   "hall_inside_m": [
+    10.0,
+    4.0,
+    3.0
+   ],
+   "wall_cm": 50.0,
+   "beam_height_m": 1.2,
+   "hall_surface_m2": 164.0,
+   "material": "G4_CONCRETE (NIST ordinary concrete)",
+   "configs": {
+    "W 2 cm + 10 cm lead": {
+     "side_80_100deg": {
+      "open": {
+       "seeds": 8,
+       "electrons": 80000,
+       "fluence_per_cm2_per_electron": [
+        1.5294616304637123e-06,
+        7.536825205459222e-08
+       ],
+       "thermal_below_0p5eV": [
+        0.0,
+        0.0
+       ],
+       "epithermal_0p5eV_to_0p1MeV": [
+        3.8209708481594746e-08,
+        1.0058555585527403e-08
+       ],
+       "fast_above_0p1MeV": [
+        1.4912519219821175e-06,
+        7.156685830859332e-08
+       ],
+       "flips_per_pulse_per_chip_fast_term": [
+        0.011566544940309113,
+        0.0005389913961626994
+       ],
+       "flips_per_pulse_per_chip_thermal_term": [
+        6.8126072006896674e-06,
+        3.930985276670037e-07
+       ],
+       "flips_per_pulse_per_chip": [
+        0.011573357547509804,
+        0.0005392992441950426
+       ]
+      },
+      "box": {
+       "seeds": 8,
+       "electrons": 80000,
+       "fluence_per_cm2_per_electron": [
+        2.1339860870035053e-06,
+        9.397936729039125e-08
+       ],
+       "thermal_below_0p5eV": [
+        2.1017081945315902e-07,
+        4.7133891144394294e-08
+       ],
+       "epithermal_0p5eV_to_0p1MeV": [
+        1.9473774728352616e-07,
+        3.515307525301527e-08
+       ],
+       "fast_above_0p1MeV": [
+        1.72907752026682e-06,
+        4.398293717458423e-08
+       ],
+       "flips_per_pulse_per_chip_fast_term": [
+        0.01304616921283535,
+        0.00046138256872896495
+       ],
+       "flips_per_pulse_per_chip_thermal_term": [
+        0.0030348440227201275,
+        0.0006783183756527206
+       ],
+       "flips_per_pulse_per_chip": [
+        0.01608101323555548,
+        0.0004609508585622441
+       ]
+      },
+      "hall_adds": {
+       "fluence_per_cm2_per_electron": [
+        6.04524456539793e-07,
+        1.2046781683946467e-07
+       ],
+       "thermal_below_0p5eV": [
+        2.1017081945315902e-07,
+        4.7133891144394294e-08
+       ],
+       "epithermal_0p5eV_to_0p1MeV": [
+        1.5652803880193142e-07,
+        3.656382420113218e-08
+       ],
+       "fast_above_0p1MeV": [
+        2.3782559828470236e-07,
+        8.400186885222076e-08
+       ],
+       "flips_per_pulse_per_chip_fast_term": [
+        0.0014796242725262365,
+        0.0007094967229412367
+       ],
+       "flips_per_pulse_per_chip_thermal_term": [
+        0.003028031415519438,
+        0.0006783184895567848
+       ],
+       "flips_per_pulse_per_chip": [
+        0.004507655688045675,
+        0.000709450046725359
+       ]
+      },
+      "hall_adds_fraction_of_flips": 0.3894855636785861
+     },
+     "all_angles": {
+      "open": {
+       "seeds": 8,
+       "electrons": 80000,
+       "fluence_per_cm2_per_electron": [
+        1.798850146049978e-06,
+        2.1554542323745902e-08
+       ],
+       "thermal_below_0p5eV": [
+        0.0,
+        0.0
+       ],
+       "epithermal_0p5eV_to_0p1MeV": [
+        4.310071317425983e-08,
+        5.079133695184417e-09
+       ],
+       "fast_above_0p1MeV": [
+        1.7557494328757179e-06,
+        1.9815275935144703e-08
+       ],
+       "flips_per_pulse_per_chip_fast_term": [
+        0.0140782342229447,
+        0.00016230398502512322
+       ],
+       "flips_per_pulse_per_chip_thermal_term": [
+        7.99096820805809e-06,
+        1.490566338277324e-07
+       ],
+       "flips_per_pulse_per_chip": [
+        0.014086225191152756,
+        0.0001623062524501612
+       ]
+      },
+      "box": {
+       "seeds": 8,
+       "electrons": 80000,
+       "fluence_per_cm2_per_electron": [
+        2.312954339285527e-06,
+        3.146718710046789e-08
+       ],
+       "thermal_below_0p5eV": [
+        1.990269663000752e-07,
+        1.909809908253885e-08
+       ],
+       "epithermal_0p5eV_to_0p1MeV": [
+        1.9342645190742438e-07,
+        2.318626394027574e-08
+       ],
+       "fast_above_0p1MeV": [
+        1.9205009210780273e-06,
+        2.7690934358101957e-08
+       ],
+       "flips_per_pulse_per_chip_fast_term": [
+        0.01536562504689499,
+        0.0002485742104937923
+       ],
+       "flips_per_pulse_per_chip_thermal_term": [
+        0.003124430384849209,
+        0.00031622208625473183
+       ],
+       "flips_per_pulse_per_chip": [
+        0.018490055431744198,
+        0.00017754742313891707
+       ]
+      },
+      "hall_adds": {
+       "fluence_per_cm2_per_electron": [
+        5.14104193235549e-07,
+        3.81416066625674e-08
+       ],
+       "thermal_below_0p5eV": [
+        1.990269663000752e-07,
+        1.909809908253885e-08
+       ],
+       "epithermal_0p5eV_to_0p1MeV": [
+        1.5032573873316456e-07,
+        2.3736057688708308e-08
+       ],
+       "fast_above_0p1MeV": [
+        1.6475148820230947e-07,
+        3.405044795609356e-08
+       ],
+       "flips_per_pulse_per_chip_fast_term": [
+        0.001287390823950291,
+        0.00029686987330756147
+       ],
+       "flips_per_pulse_per_chip_thermal_term": [
+        0.0031164394166411508,
+        0.0003162221213849138
+       ],
+       "flips_per_pulse_per_chip": [
+        0.004403830240591442,
+        0.00024055437440978936
+       ]
+      },
+      "hall_adds_fraction_of_flips": 0.3126338093300815
+     },
+     "iaea_check": {
+      "neutrons_leaving_per_electron": 0.053165625,
+      "thermal_1p26_QN_over_S_per_cm2_per_electron": 4.084676067073171e-08,
+      "scatter_5p4_QN_over_S_per_cm2_per_electron": 1.7505754573170732e-07
+     }
+    },
+    "W 2 cm + 10 cm polyethylene": {
+     "side_80_100deg": {
+      "open": {
+       "seeds": 8,
+       "electrons": 80000,
+       "fluence_per_cm2_per_electron": [
+        3.872993736320218e-07,
+        3.376672616886336e-08
+       ],
+       "thermal_below_0p5eV": [
+        2.527540648713788e-07,
+        1.9067251233274623e-08
+       ],
+       "epithermal_0p5eV_to_0p1MeV": [
+        5.196635565827267e-08,
+        1.6806873016991394e-08
+       ],
+       "fast_above_0p1MeV": [
+        8.257895310237033e-08,
+        1.9736801082500678e-08
+       ],
+       "flips_per_pulse_per_chip_fast_term": [
+        0.001052715435147166,
+        0.0003457728816643657
+       ],
+       "flips_per_pulse_per_chip_thermal_term": [
+        0.003828724576785021,
+        0.0002562425661986321
+       ],
+       "flips_per_pulse_per_chip": [
+        0.004881440011932186,
+        0.00044575688189869877
+       ]
+      },
+      "box": {
+       "seeds": 8,
+       "electrons": 80000,
+       "fluence_per_cm2_per_electron": [
+        5.722827791190597e-07,
+        4.880680053722645e-08
+       ],
+       "thermal_below_0p5eV": [
+        3.4934456352355055e-07,
+        4.017095808173003e-08
+       ],
+       "epithermal_0p5eV_to_0p1MeV": [
+        1.1022434414127191e-07,
+        9.158967823560343e-09
+       ],
+       "fast_above_0p1MeV": [
+        1.1271387145423725e-07,
+        1.528671030858723e-08
+       ],
+       "flips_per_pulse_per_chip_fast_term": [
+        0.0010359771956631578,
+        0.00019152885367879093
+       ],
+       "flips_per_pulse_per_chip_thermal_term": [
+        0.006003602574570154,
+        0.0007337280098383593
+       ],
+       "flips_per_pulse_per_chip": [
+        0.007039579770233311,
+        0.0008187543177841805
+       ]
+      },
+      "hall_adds": {
+       "fluence_per_cm2_per_electron": [
+        1.8498340548703788e-07,
+        5.934893069671609e-08
+       ],
+       "thermal_below_0p5eV": [
+        9.659049865217175e-08,
+        4.446645862666516e-08
+       ],
+       "epithermal_0p5eV_to_0p1MeV": [
+        5.8257988482999244e-08,
+        1.914047209977557e-08
+       ],
+       "fast_above_0p1MeV": [
+        3.013491835186693e-08,
+        2.4964471334856402e-08
+       ],
+       "flips_per_pulse_per_chip_fast_term": [
+        -1.6738239484008228e-05,
+        0.00039527482526210945
+       ],
+       "flips_per_pulse_per_chip_thermal_term": [
+        0.0021748779977851327,
+        0.0007771853351379064
+       ],
+       "flips_per_pulse_per_chip": [
+        0.002158139758301125,
+        0.0009322327127119543
+       ]
+      },
+      "hall_adds_fraction_of_flips": 0.442111293598973
+     },
+     "all_angles": {
+      "open": {
+       "seeds": 8,
+       "electrons": 80000,
+       "fluence_per_cm2_per_electron": [
+        4.799076046706541e-07,
+        1.7256114012234576e-08
+       ],
+       "thermal_below_0p5eV": [
+        2.792564242097233e-07,
+        7.436130248807779e-09
+       ],
+       "epithermal_0p5eV_to_0p1MeV": [
+        7.418145643971727e-08,
+        6.0769722851379325e-09
+       ],
+       "fast_above_0p1MeV": [
+        1.2646972402121357e-07,
+        1.1260981162220635e-08
+       ],
+       "flips_per_pulse_per_chip_fast_term": [
+        0.0018326609396748885,
+        0.0002540626550627624
+       ],
+       "flips_per_pulse_per_chip_thermal_term": [
+        0.004463941219091833,
+        0.00010128962931372547
+       ],
+       "flips_per_pulse_per_chip": [
+        0.006296602158766722,
+        0.0003125369735719965
+       ]
+      },
+      "box": {
+       "seeds": 8,
+       "electrons": 80000,
+       "fluence_per_cm2_per_electron": [
+        5.5369882332125e-07,
+        2.9990647694558034e-08
+       ],
+       "thermal_below_0p5eV": [
+        3.1994992296033105e-07,
+        2.2286685578009915e-08
+       ],
+       "epithermal_0p5eV_to_0p1MeV": [
+        8.731342820057588e-08,
+        6.819642172462696e-09
+       ],
+       "fast_above_0p1MeV": [
+        1.4643547216034304e-07,
+        1.1985961929189229e-08
+       ],
+       "flips_per_pulse_per_chip_fast_term": [
+        0.0018588409401563894,
+        0.00019986323907450267
+       ],
+       "flips_per_pulse_per_chip_thermal_term": [
+        0.0053761102965174295,
+        0.00043015817404312424
+       ],
+       "flips_per_pulse_per_chip": [
+        0.007234951236673819,
+        0.0005741598065883281
+       ]
+      },
+      "hall_adds": {
+       "fluence_per_cm2_per_electron": [
+        7.37912186505959e-08,
+        3.460075750532548e-08
+       ],
+       "thermal_below_0p5eV": [
+        4.0693498750607735e-08,
+        2.349451823575681e-08
+       ],
+       "epithermal_0p5eV_to_0p1MeV": [
+        1.313197176085861e-08,
+        9.134391688271653e-09
+       ],
+       "fast_above_0p1MeV": [
+        1.996574813912947e-08,
+        1.6446062753858797e-08
+       ],
+       "flips_per_pulse_per_chip_fast_term": [
+        2.6180000481500904e-05,
+        0.0003232539977028776
+       ],
+       "flips_per_pulse_per_chip_thermal_term": [
+        0.0009121690774255963,
+        0.00044192266710661797
+       ],
+       "flips_per_pulse_per_chip": [
+        0.0009383490779070972,
+        0.0006537115903447706
+       ]
+      },
+      "hall_adds_fraction_of_flips": 0.14902467302950675
+     },
+     "iaea_check": {
+      "neutrons_leaving_per_electron": 0.01331,
+      "thermal_1p26_QN_over_S_per_cm2_per_electron": 1.0225975609756098e-08,
+      "scatter_5p4_QN_over_S_per_cm2_per_electron": 4.3825609756097564e-08
+     }
+    }
+   }
+  },
+  "box30x5x3.5w50": {
+   "note": "Geant4, neutron fluence by track length in a 50-51 cm shell around the converter, per beam electron, with and without a concrete hall. Flips use the same sigma(E) as rate_calc.py, at 30 nC per pulse. Values are [mean, standard error between seeds].",
+   "hall_inside_m": [
+    30.0,
+    5.0,
+    3.5
+   ],
+   "wall_cm": 50.0,
+   "beam_height_m": 1.2,
+   "hall_surface_m2": 545.0,
+   "material": "G4_CONCRETE (NIST ordinary concrete)",
+   "configs": {
+    "W 2 cm + 10 cm lead": {
+     "side_80_100deg": {
+      "open": {
+       "seeds": 8,
+       "electrons": 80000,
+       "fluence_per_cm2_per_electron": [
+        1.5294616304637123e-06,
+        7.536825205459222e-08
+       ],
+       "thermal_below_0p5eV": [
+        0.0,
+        0.0
+       ],
+       "epithermal_0p5eV_to_0p1MeV": [
+        3.8209708481594746e-08,
+        1.0058555585527403e-08
+       ],
+       "fast_above_0p1MeV": [
+        1.4912519219821175e-06,
+        7.156685830859332e-08
+       ],
+       "flips_per_pulse_per_chip_fast_term": [
+        0.011566544940309113,
+        0.0005389913961626994
+       ],
+       "flips_per_pulse_per_chip_thermal_term": [
+        6.8126072006896674e-06,
+        3.930985276670037e-07
+       ],
+       "flips_per_pulse_per_chip": [
+        0.011573357547509804,
+        0.0005392992441950426
+       ]
+      },
+      "box": {
+       "seeds": 8,
+       "electrons": 80000,
+       "fluence_per_cm2_per_electron": [
+        1.8720698020892739e-06,
+        9.468854782728183e-08
+       ],
+       "thermal_below_0p5eV": [
+        1.1610682401304631e-07,
+        4.583529336348955e-08
+       ],
+       "epithermal_0p5eV_to_0p1MeV": [
+        1.3265567564487168e-07,
+        3.9673806646031684e-08
+       ],
+       "fast_above_0p1MeV": [
+        1.6233073024313558e-06,
+        8.052150504264979e-08
+       ],
+       "flips_per_pulse_per_chip_fast_term": [
+        0.012885375682466305,
+        0.0005238485929159307
+       ],
+       "flips_per_pulse_per_chip_thermal_term": [
+        0.002073712552885971,
+        0.0008384931426709503
+       ],
+       "flips_per_pulse_per_chip": [
+        0.014959088235352276,
+        0.0007789784751368277
+       ]
+      },
+      "hall_adds": {
+       "fluence_per_cm2_per_electron": [
+        3.426081716255616e-07,
+        1.2102187615222292e-07
+       ],
+       "thermal_below_0p5eV": [
+        1.1610682401304631e-07,
+        4.583529336348955e-08
+       ],
+       "epithermal_0p5eV_to_0p1MeV": [
+        9.444596716327694e-08,
+        4.09290297252922e-08
+       ],
+       "fast_above_0p1MeV": [
+        1.3205538044923822e-07,
+        1.0772895610046422e-07
+       ],
+       "flips_per_pulse_per_chip_fast_term": [
+        0.0013188307421571916,
+        0.000751617637790264
+       ],
+       "flips_per_pulse_per_chip_thermal_term": [
+        0.0020668999456852815,
+        0.0008384932348162739
+       ],
+       "flips_per_pulse_per_chip": [
+        0.003385730687842472,
+        0.0009474445311023973
+       ]
+      },
+      "hall_adds_fraction_of_flips": 0.29254524228977674
+     },
+     "all_angles": {
+      "open": {
+       "seeds": 8,
+       "electrons": 80000,
+       "fluence_per_cm2_per_electron": [
+        1.798850146049978e-06,
+        2.1554542323745902e-08
+       ],
+       "thermal_below_0p5eV": [
+        0.0,
+        0.0
+       ],
+       "epithermal_0p5eV_to_0p1MeV": [
+        4.310071317425983e-08,
+        5.079133695184417e-09
+       ],
+       "fast_above_0p1MeV": [
+        1.7557494328757179e-06,
+        1.9815275935144703e-08
+       ],
+       "flips_per_pulse_per_chip_fast_term": [
+        0.0140782342229447,
+        0.00016230398502512322
+       ],
+       "flips_per_pulse_per_chip_thermal_term": [
+        7.99096820805809e-06,
+        1.490566338277324e-07
+       ],
+       "flips_per_pulse_per_chip": [
+        0.014086225191152756,
+        0.0001623062524501612
+       ]
+      },
+      "box": {
+       "seeds": 8,
+       "electrons": 80000,
+       "fluence_per_cm2_per_electron": [
+        2.040101652276368e-06,
+        5.4262263551159145e-08
+       ],
+       "thermal_below_0p5eV": [
+        1.0740030620579661e-07,
+        1.3078134044169214e-08
+       ],
+       "epithermal_0p5eV_to_0p1MeV": [
+        1.3497540552719216e-07,
+        1.96595602386683e-08
+       ],
+       "fast_above_0p1MeV": [
+        1.797725940543379e-06,
+        4.0635936422700774e-08
+       ],
+       "flips_per_pulse_per_chip_fast_term": [
+        0.014813082827456421,
+        0.0003512734397124063
+       ],
+       "flips_per_pulse_per_chip_thermal_term": [
+        0.0016745582249074941,
+        0.00022058237922004952
+       ],
+       "flips_per_pulse_per_chip": [
+        0.016487641052363913,
+        0.000494745617846246
+       ]
+      },
+      "hall_adds": {
+       "fluence_per_cm2_per_electron": [
+        2.4125150622639007e-07,
+        5.8386569863981623e-08
+       ],
+       "thermal_below_0p5eV": [
+        1.0740030620579661e-07,
+        1.3078134044169214e-08
+       ],
+       "epithermal_0p5eV_to_0p1MeV": [
+        9.187469235293233e-08,
+        2.0305070989075245e-08
+       ],
+       "fast_above_0p1MeV": [
+        4.197650766766122e-08,
+        4.5209783115335824e-08
+       ],
+       "flips_per_pulse_per_chip_fast_term": [
+        0.0007348486045117217,
+        0.0003869568619399596
+       ],
+       "flips_per_pulse_per_chip_thermal_term": [
+        0.001666567256699436,
+        0.00022058242958190895
+       ],
+       "flips_per_pulse_per_chip": [
+        0.0024014158612111567,
+        0.0005206885306615454
+       ]
+      },
+      "hall_adds_fraction_of_flips": 0.17047972956725357
+     },
+     "iaea_check": {
+      "neutrons_leaving_per_electron": 0.053165625,
+      "thermal_1p26_QN_over_S_per_cm2_per_electron": 1.2291502293577982e-08,
+      "scatter_5p4_QN_over_S_per_cm2_per_electron": 5.2677866972477065e-08
+     }
+    },
+    "W 2 cm + 10 cm polyethylene": {
+     "side_80_100deg": {
+      "open": {
+       "seeds": 8,
+       "electrons": 80000,
+       "fluence_per_cm2_per_electron": [
+        3.872993736320218e-07,
+        3.376672616886336e-08
+       ],
+       "thermal_below_0p5eV": [
+        2.527540648713788e-07,
+        1.9067251233274623e-08
+       ],
+       "epithermal_0p5eV_to_0p1MeV": [
+        5.196635565827267e-08,
+        1.6806873016991394e-08
+       ],
+       "fast_above_0p1MeV": [
+        8.257895310237033e-08,
+        1.9736801082500678e-08
+       ],
+       "flips_per_pulse_per_chip_fast_term": [
+        0.001052715435147166,
+        0.0003457728816643657
+       ],
+       "flips_per_pulse_per_chip_thermal_term": [
+        0.003828724576785021,
+        0.0002562425661986321
+       ],
+       "flips_per_pulse_per_chip": [
+        0.004881440011932186,
+        0.00044575688189869877
+       ]
+      },
+      "box": {
+       "seeds": 8,
+       "electrons": 80000,
+       "fluence_per_cm2_per_electron": [
+        4.267609818221852e-07,
+        3.27541313802635e-08
+       ],
+       "thermal_below_0p5eV": [
+        2.5187286834316557e-07,
+        1.9181243108003116e-08
+       ],
+       "epithermal_0p5eV_to_0p1MeV": [
+        8.415551104528217e-08,
+        1.8002514272952628e-08
+       ],
+       "fast_above_0p1MeV": [
+        9.073260243373743e-08,
+        1.746548820444601e-08
+       ],
+       "flips_per_pulse_per_chip_fast_term": [
+        0.0011013378679415747,
+        0.00023635551742189463
+       ],
+       "flips_per_pulse_per_chip_thermal_term": [
+        0.0042313392065885455,
+        0.00044124396742421595
+       ],
+       "flips_per_pulse_per_chip": [
+        0.005332677074530119,
+        0.0004931826083233471
+       ]
+      },
+      "hall_adds": {
+       "fluence_per_cm2_per_electron": [
+        3.9461608190163364e-08,
+        4.7042798796825044e-08
+       ],
+       "thermal_below_0p5eV": [
+        -8.811965282132294e-10,
+        2.7045889831194864e-08
+       ],
+       "epithermal_0p5eV_to_0p1MeV": [
+        3.2189155387009504e-08,
+        2.4628469314131897e-08
+       ],
+       "fast_above_0p1MeV": [
+        8.153649331367103e-09,
+        2.6354972874010752e-08
+       ],
+       "flips_per_pulse_per_chip_fast_term": [
+        4.862243279440872e-05,
+        0.0004188350705352299
+       ],
+       "flips_per_pulse_per_chip_thermal_term": [
+        0.00040261462980352436,
+        0.0005102514003119667
+       ],
+       "flips_per_pulse_per_chip": [
+        0.0004512370625979331,
+        0.0006647768670107817
+       ]
+      },
+      "hall_adds_fraction_of_flips": 0.09243933378161562
+     },
+     "all_angles": {
+      "open": {
+       "seeds": 8,
+       "electrons": 80000,
+       "fluence_per_cm2_per_electron": [
+        4.799076046706541e-07,
+        1.7256114012234576e-08
+       ],
+       "thermal_below_0p5eV": [
+        2.792564242097233e-07,
+        7.436130248807779e-09
+       ],
+       "epithermal_0p5eV_to_0p1MeV": [
+        7.418145643971727e-08,
+        6.0769722851379325e-09
+       ],
+       "fast_above_0p1MeV": [
+        1.2646972402121357e-07,
+        1.1260981162220635e-08
+       ],
+       "flips_per_pulse_per_chip_fast_term": [
+        0.0018326609396748885,
+        0.0002540626550627624
+       ],
+       "flips_per_pulse_per_chip_thermal_term": [
+        0.004463941219091833,
+        0.00010128962931372547
+       ],
+       "flips_per_pulse_per_chip": [
+        0.006296602158766722,
+        0.0003125369735719965
+       ]
+      },
+      "box": {
+       "seeds": 8,
+       "electrons": 80000,
+       "fluence_per_cm2_per_electron": [
+        5.28195558965129e-07,
+        1.493611693978995e-08
+       ],
+       "thermal_below_0p5eV": [
+        3.15240446045626e-07,
+        1.6767919567271e-08
+       ],
+       "epithermal_0p5eV_to_0p1MeV": [
+        8.660835160370413e-08,
+        7.501116353733892e-09
+       ],
+       "fast_above_0p1MeV": [
+        1.263467613157989e-07,
+        9.630124702460994e-09
+       ],
+       "flips_per_pulse_per_chip_fast_term": [
+        0.0016962249525084888,
+        0.00020362749270585396
+       ],
+       "flips_per_pulse_per_chip_thermal_term": [
+        0.005080807608409025,
+        0.00026691318844114287
+       ],
+       "flips_per_pulse_per_chip": [
+        0.006777032560917513,
+        0.00025273051996595875
+       ]
+      },
+      "hall_adds": {
+       "fluence_per_cm2_per_electron": [
+        4.8287954294474876e-08,
+        2.2822380683055805e-08
+       ],
+       "thermal_below_0p5eV": [
+        3.598402183590268e-08,
+        1.834282311127989e-08
+       ],
+       "epithermal_0p5eV_to_0p1MeV": [
+        1.2426895163986861e-08,
+        9.65382508162379e-09
+       ],
+       "fast_above_0p1MeV": [
+        -1.2296270541467816e-10,
+        1.4817185917738815e-08
+       ],
+       "flips_per_pulse_per_chip_fast_term": [
+        -0.0001364359871663997,
+        0.00032559482256819256
+       ],
+       "flips_per_pulse_per_chip_thermal_term": [
+        0.000616866389317192,
+        0.00028548597018124896
+       ],
+       "flips_per_pulse_per_chip": [
+        0.00048043040215079054,
+        0.0004019354121893301
+       ]
+      },
+      "hall_adds_fraction_of_flips": 0.07629994559556064
+     },
+     "iaea_check": {
+      "neutrons_leaving_per_electron": 0.01331,
+      "thermal_1p26_QN_over_S_per_cm2_per_electron": 3.0771743119266054e-09,
+      "scatter_5p4_QN_over_S_per_cm2_per_electron": 1.3187889908256882e-08
+     }
+    }
+   }
+  },
+  "box10x4x3w50_noem": {
+   "note": "Geant4, neutron fluence by track length in a 50-51 cm shell around the converter, per beam electron, with and without a concrete hall. Flips use the same sigma(E) as rate_calc.py, at 30 nC per pulse. Values are [mean, standard error between seeds].",
+   "hall_inside_m": [
+    10.0,
+    4.0,
+    3.0
+   ],
+   "wall_cm": 50.0,
+   "beam_height_m": 1.2,
+   "hall_surface_m2": 164.0,
+   "material": "G4_CONCRETE (NIST ordinary concrete)",
+   "configs": {
+    "W 2 cm + 10 cm lead": {
+     "side_80_100deg": {
+      "open": {
+       "seeds": 8,
+       "electrons": 80000,
+       "fluence_per_cm2_per_electron": [
+        1.5294616304637123e-06,
+        7.536825205459222e-08
+       ],
+       "thermal_below_0p5eV": [
+        0.0,
+        0.0
+       ],
+       "epithermal_0p5eV_to_0p1MeV": [
+        3.8209708481594746e-08,
+        1.0058555585527403e-08
+       ],
+       "fast_above_0p1MeV": [
+        1.4912519219821175e-06,
+        7.156685830859332e-08
+       ],
+       "flips_per_pulse_per_chip_fast_term": [
+        0.011566544940309113,
+        0.0005389913961626994
+       ],
+       "flips_per_pulse_per_chip_thermal_term": [
+        6.8126072006896674e-06,
+        3.930985276670037e-07
+       ],
+       "flips_per_pulse_per_chip": [
+        0.011573357547509804,
+        0.0005392992441950426
+       ]
+      },
+      "box": {
+       "seeds": 8,
+       "electrons": 80000,
+       "fluence_per_cm2_per_electron": [
+        2.0610496786041346e-06,
+        5.9592727289411774e-08
+       ],
+       "thermal_below_0p5eV": [
+        1.869565611692573e-07,
+        4.610241150080278e-08
+       ],
+       "epithermal_0p5eV_to_0p1MeV": [
+        1.5513179990127307e-07,
+        3.490367057209028e-08
+       ],
+       "fast_above_0p1MeV": [
+        1.7189613175336047e-06,
+        6.00809902145609e-08
+       ],
+       "flips_per_pulse_per_chip_fast_term": [
+        0.014086962444302763,
+        0.0007264339544575976
+       ],
+       "flips_per_pulse_per_chip_thermal_term": [
+        0.0028052310879900415,
+        0.0004661442430684892
+       ],
+       "flips_per_pulse_per_chip": [
+        0.0168921935322928,
+        0.0009263059316874997
+       ]
+      },
+      "hall_adds": {
+       "fluence_per_cm2_per_electron": [
+        5.315880481404224e-07,
+        9.608156203744163e-08
+       ],
+       "thermal_below_0p5eV": [
+        1.869565611692573e-07,
+        4.610241150080278e-08
+       ],
+       "epithermal_0p5eV_to_0p1MeV": [
+        1.1692209141967833e-07,
+        3.632410714487206e-08
+       ],
+       "fast_above_0p1MeV": [
+        2.277093955514871e-07,
+        9.344271289578677e-08
+       ],
+       "flips_per_pulse_per_chip_fast_term": [
+        0.0025204175039936494,
+        0.0009045540422364597
+       ],
+       "flips_per_pulse_per_chip_thermal_term": [
+        0.002798418480789352,
+        0.0004661444088180692
+       ],
+       "flips_per_pulse_per_chip": [
+        0.005318835984782996,
+        0.001071861163522959
+       ]
+      },
+      "hall_adds_fraction_of_flips": 0.4595758804606732
+     },
+     "all_angles": {
+      "open": {
+       "seeds": 8,
+       "electrons": 80000,
+       "fluence_per_cm2_per_electron": [
+        1.798850146049978e-06,
+        2.1554542323745902e-08
+       ],
+       "thermal_below_0p5eV": [
+        0.0,
+        0.0
+       ],
+       "epithermal_0p5eV_to_0p1MeV": [
+        4.310071317425983e-08,
+        5.079133695184417e-09
+       ],
+       "fast_above_0p1MeV": [
+        1.7557494328757179e-06,
+        1.9815275935144703e-08
+       ],
+       "flips_per_pulse_per_chip_fast_term": [
+        0.0140782342229447,
+        0.00016230398502512322
+       ],
+       "flips_per_pulse_per_chip_thermal_term": [
+        7.99096820805809e-06,
+        1.490566338277324e-07
+       ],
+       "flips_per_pulse_per_chip": [
+        0.014086225191152756,
+        0.0001623062524501612
+       ]
+      },
+      "box": {
+       "seeds": 8,
+       "electrons": 80000,
+       "fluence_per_cm2_per_electron": [
+        2.309111948170936e-06,
+        6.769520534455389e-08
+       ],
+       "thermal_below_0p5eV": [
+        2.048541486010073e-07,
+        2.2204112076858913e-08
+       ],
+       "epithermal_0p5eV_to_0p1MeV": [
+        1.8411103882760496e-07,
+        2.4236139937347763e-08
+       ],
+       "fast_above_0p1MeV": [
+        1.920146760742324e-06,
+        5.8989001573951706e-08
+       ],
+       "flips_per_pulse_per_chip_fast_term": [
+        0.015603153467118866,
+        0.000614791884238064
+       ],
+       "flips_per_pulse_per_chip_thermal_term": [
+        0.003418335541526359,
+        0.00034473880498752784
+       ],
+       "flips_per_pulse_per_chip": [
+        0.019021489008645222,
+        0.0006895074173224876
+       ]
+      },
+      "hall_adds": {
+       "fluence_per_cm2_per_electron": [
+        5.102618021209581e-07,
+        7.104392388816563e-08
+       ],
+       "thermal_below_0p5eV": [
+        2.048541486010073e-07,
+        2.2204112076858913e-08
+       ],
+       "epithermal_0p5eV_to_0p1MeV": [
+        1.4101032565334513e-07,
+        2.4762634717579245e-08
+       ],
+       "fast_above_0p1MeV": [
+        1.6439732786660598e-07,
+        6.222818868549527e-08
+       ],
+       "flips_per_pulse_per_chip_fast_term": [
+        0.0015249192441741666,
+        0.0006358550498973996
+       ],
+       "flips_per_pulse_per_chip_thermal_term": [
+        0.003410344573318301,
+        0.00034473883721174907
+       ],
+       "flips_per_pulse_per_chip": [
+        0.004935263817492467,
+        0.0007083528768397447
+       ]
+      },
+      "hall_adds_fraction_of_flips": 0.350360991005042
+     },
+     "iaea_check": {
+      "neutrons_leaving_per_electron": 0.053165625,
+      "thermal_1p26_QN_over_S_per_cm2_per_electron": 4.084676067073171e-08,
+      "scatter_5p4_QN_over_S_per_cm2_per_electron": 1.7505754573170732e-07
+     }
+    },
+    "W 2 cm + 10 cm polyethylene": {
+     "side_80_100deg": {
+      "open": {
+       "seeds": 8,
+       "electrons": 80000,
+       "fluence_per_cm2_per_electron": [
+        3.872993736320218e-07,
+        3.376672616886336e-08
+       ],
+       "thermal_below_0p5eV": [
+        2.527540648713788e-07,
+        1.9067251233274623e-08
+       ],
+       "epithermal_0p5eV_to_0p1MeV": [
+        5.196635565827267e-08,
+        1.6806873016991394e-08
+       ],
+       "fast_above_0p1MeV": [
+        8.257895310237033e-08,
+        1.9736801082500678e-08
+       ],
+       "flips_per_pulse_per_chip_fast_term": [
+        0.001052715435147166,
+        0.0003457728816643657
+       ],
+       "flips_per_pulse_per_chip_thermal_term": [
+        0.003828724576785021,
+        0.0002562425661986321
+       ],
+       "flips_per_pulse_per_chip": [
+        0.004881440011932186,
+        0.00044575688189869877
+       ]
+      },
+      "box": {
+       "seeds": 8,
+       "electrons": 80000,
+       "fluence_per_cm2_per_electron": [
+        4.980502229394222e-07,
+        4.943322913774418e-08
+       ],
+       "thermal_below_0p5eV": [
+        2.7921642220294886e-07,
+        2.3091812092189202e-08
+       ],
+       "epithermal_0p5eV_to_0p1MeV": [
+        7.888451918897294e-08,
+        1.1454544493744158e-08
+       ],
+       "fast_above_0p1MeV": [
+        1.3994928154750052e-07,
+        2.652525365954115e-08
+       ],
+       "flips_per_pulse_per_chip_fast_term": [
+        0.0015864666147550896,
+        0.00038396849930042516
+       ],
+       "flips_per_pulse_per_chip_thermal_term": [
+        0.004339454687333485,
+        0.00038545536431649786
+       ],
+       "flips_per_pulse_per_chip": [
+        0.005925921302088575,
+        0.0006411296818700254
+       ]
+      },
+      "hall_adds": {
+       "fluence_per_cm2_per_electron": [
+        1.107508493074004e-07,
+        5.986514795060413e-08
+       ],
+       "thermal_below_0p5eV": [
+        2.6462357331570055e-08,
+        2.99464831874093e-08
+       ],
+       "epithermal_0p5eV_to_0p1MeV": [
+        2.6918163530700273e-08,
+        2.033906512523223e-08
+       ],
+       "fast_above_0p1MeV": [
+        5.737032844513019e-08,
+        3.3062522569719346e-08
+       ],
+       "flips_per_pulse_per_chip_fast_term": [
+        0.0005337511796079236,
+        0.0005167114225072832
+       ],
+       "flips_per_pulse_per_chip_thermal_term": [
+        0.0005107301105484637,
+        0.00046285644708961814
+       ],
+       "flips_per_pulse_per_chip": [
+        0.0010444812901563892,
+        0.0007808626426810355
+       ]
+      },
+      "hall_adds_fraction_of_flips": 0.2139699120757933
+     },
+     "all_angles": {
+      "open": {
+       "seeds": 8,
+       "electrons": 80000,
+       "fluence_per_cm2_per_electron": [
+        4.799076046706541e-07,
+        1.7256114012234576e-08
+       ],
+       "thermal_below_0p5eV": [
+        2.792564242097233e-07,
+        7.436130248807779e-09
+       ],
+       "epithermal_0p5eV_to_0p1MeV": [
+        7.418145643971727e-08,
+        6.0769722851379325e-09
+       ],
+       "fast_above_0p1MeV": [
+        1.2646972402121357e-07,
+        1.1260981162220635e-08
+       ],
+       "flips_per_pulse_per_chip_fast_term": [
+        0.0018326609396748885,
+        0.0002540626550627624
+       ],
+       "flips_per_pulse_per_chip_thermal_term": [
+        0.004463941219091833,
+        0.00010128962931372547
+       ],
+       "flips_per_pulse_per_chip": [
+        0.006296602158766722,
+        0.0003125369735719965
+       ]
+      },
+      "box": {
+       "seeds": 8,
+       "electrons": 80000,
+       "fluence_per_cm2_per_electron": [
+        5.796751398592275e-07,
+        3.141672774187866e-08
+       ],
+       "thermal_below_0p5eV": [
+        3.60424375732172e-07,
+        2.5449787592616773e-08
+       ],
+       "epithermal_0p5eV_to_0p1MeV": [
+        8.602125383643931e-08,
+        5.025944991700139e-09
+       ],
+       "fast_above_0p1MeV": [
+        1.3322951029061627e-07,
+        1.2545402585968191e-08
+       ],
+       "flips_per_pulse_per_chip_fast_term": [
+        0.0018028037436051865,
+        0.00022371925280372196
+       ],
+       "flips_per_pulse_per_chip_thermal_term": [
+        0.0063076943238413626,
+        0.0005433382630080055
+       ],
+       "flips_per_pulse_per_chip": [
+        0.00811049806744655,
+        0.0006636476102104316
+       ]
+      },
+      "hall_adds": {
+       "fluence_per_cm2_per_electron": [
+        9.976753518857341e-08,
+        3.5843887244697204e-08
+       ],
+       "thermal_below_0p5eV": [
+        8.116795152244866e-08,
+        2.6513915621547576e-08
+       ],
+       "epithermal_0p5eV_to_0p1MeV": [
+        1.1839797396722039e-08,
+        7.886045600548493e-09
+       ],
+       "fast_above_0p1MeV": [
+        6.7597862694027e-09,
+        1.68581381765575e-08
+       ],
+       "flips_per_pulse_per_chip_fast_term": [
+        -2.9857196069702028e-05,
+        0.00033852346561589466
+       ],
+       "flips_per_pulse_per_chip_thermal_term": [
+        0.0018437531047495294,
+        0.000552698884615365
+       ],
+       "flips_per_pulse_per_chip": [
+        0.0018138959086798287,
+        0.0007335581165712502
+       ]
+      },
+      "hall_adds_fraction_of_flips": 0.2880753560321978
+     },
+     "iaea_check": {
+      "neutrons_leaving_per_electron": 0.01331,
+      "thermal_1p26_QN_over_S_per_cm2_per_electron": 1.0225975609756098e-08,
+      "scatter_5p4_QN_over_S_per_cm2_per_electron": 4.3825609756097564e-08
+     }
+    }
+   }
+  }
+ }
+}
