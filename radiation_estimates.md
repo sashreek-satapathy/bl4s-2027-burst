@@ -173,3 +173,22 @@ All arithmetic above was reproduced independently by `burst_sim/rate_calc.py`. O
 7. **Source for σ_thermal found:** Coronetti et al. 2020 ([3] above), Table II: ILL thermal neutrons, 3.3 V, (3.16 ± 0.64) × 10⁻¹⁵ cm²/bit. The same table also confirms the 200 MeV electron value and gives 2.20 × 10⁻¹⁵ at 2.5 MeV and 9.81 × 10⁻¹⁵ at 14.8 MeV (neutrons, ENEA). The Weibull fit gives 3.0 × 10⁻¹⁵ at 2.5 MeV, about 35% above that point, so the folded rate may be slightly high.
 8. **Small correction:** the fraction above 1 MeV behind lead is about 30% once the bin straddling 1 MeV is split properly (35% was a coarser count).
 9. **Direct-beam charge:** the same paper says VESPER's laser gun could go only as low as 30 pC per pulse, and that the flux was kept at the low end to avoid beam artefacts such as localised SEFIs. Logan's 0.01 nC (10 pC) per pulse may be below what CLEAR can deliver; with a 0.5–3 cm spot the fluence per pulse changes too. Worth asking CLEAR.
+
+## Check against the paper (2026-12-09)
+
+Every Cecchetto et al. (2021) value we use was checked against the open-access PDF ([JYU repository](https://jyx.jyu.fi/jyx/Record/jyx_123456789_74591)).
+
+| Value we use | Paper | Status |
+|---|---|---|
+| Part: ISSI IS61WV204816BLL-10TLI, 40 nm, 32 Mbit | Table I (date code 1650) | ✓ |
+| σ(0.144 MeV) = 3.68 × 10⁻¹⁶ cm²/bit | Table III | ✓ |
+| σ(1.2 MeV) = 1.61 × 10⁻¹⁵ cm²/bit | Table III | ✓ |
+| σ(17 MeV) = 1.91 × 10⁻¹⁴ cm²/bit | Table III | ✓ |
+| Weibull: σ_sat 1.40 × 10⁻¹⁴ cm²/bit, threshold 0.01 MeV, W 14.05 MeV, s 0.82 | **Table IV**, not Table III | ✓ values; table number corrected |
+
+Notes from the paper:
+- The measurements were taken at the chip's nominal 3.3 V. That is also the voltage of the thermal value we take from Coronetti et al. 2020.
+- σ_sat = 1.40 × 10⁻¹⁴ is the saturated cross-section for 184 MeV protons (Table III, measured at KVI). The Weibull fit uses the neutron points together with that proton value.
+- The 17 MeV point lies above the saturation value. That is why the fit undershoots it by about a factor of 2. Because under 1% of our neutrons are above 10 MeV, this has little effect on our rate.
+- Table III gives no uncertainties for these values.
+- The paper's monoenergetic measurements exclude thermal neutrons, so the thermal term has to come from Coronetti et al. 2020, as we already do.

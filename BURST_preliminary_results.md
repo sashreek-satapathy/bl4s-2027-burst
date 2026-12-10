@@ -236,7 +236,7 @@ Technical note: fluence is scored as track length per volume in a thin shell. Si
 - **Thermal neutrons from the room are not simulated.** The Geant4 world is air with no walls. In a real concrete hall, neutrons scattered back from the walls add a thermal background to every configuration, and this chip is as sensitive to thermal neutrons as to fast ones. The 1/v shape of the thermal response is also an assumption.
 - **Model checked against CERN data (section 10):** within 26% in the same chip at CLEAR. Thermal background from the room is still unsimulated.
 - **Geant4 statistics are thin in the polyethylene runs** (158 neutrons counted behind 10 cm, about 8%), and the photonuclear model carries about a factor-2 uncertainty.
-- **Cited values still to be checked against the papers.** The thermal value (3.16e-15 cm² per bit) and the 200 MeV electron value are confirmed in Coronetti et al. 2020, Table II; the Cecchetto values are not yet checked.
+- **Cited values checked against the papers.** The thermal value (3.16e-15 cm² per bit) and the 200 MeV electron value are confirmed in Coronetti et al. 2020, Table II; the Cecchetto values (Tables I, III and IV) were checked against the paper on 2026-12-09 and all match (see `radiation_estimates.md`).
 - **Readout speed:** reading 2 × 4 MiB every second needs checking on the actual microcontroller.
 - **Direct-electron arm:** board stacking not simulated; dose tolerance is from gamma tests, not pulsed electrons.
 - **CLEAR beam parameters not read.** The 2027 Beams & Detectors document is over 10 MB and did not download in this session. Read it for energy, charge per pulse, repetition rate, and whether own electronics are allowed.
