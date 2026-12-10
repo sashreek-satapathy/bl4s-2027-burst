@@ -1,21 +1,21 @@
 {
  "note": "Built on Logan's estimate. Geant4 flux, published cross-sections, assumed beam settings. Expectations, not measurements.",
  "logan_check": {
-  "neutron_fluence_per_electron": 1.4068839703843578e-06,
-  "neutrons_counted_in_geant4": 614,
-  "geant4_stat_error": 0.04035671561356309,
-  "neutron_fluence_per_pulse": 263432.3720360207,
-  "neutron_upsets_per_pulse_per_chip": 0.014231311018670985,
-  "neutron_MiB_for_1000_in_6000_pulses": 46.845063381161665,
+  "neutron_fluence_per_electron": 1.4559186885703923e-06,
+  "neutrons_counted_in_geant4": 15885,
+  "geant4_stat_error": 0.007934259315429652,
+  "neutron_fluence_per_pulse": 272613.8911916735,
+  "neutron_upsets_per_pulse_per_chip": 0.014727320881536717,
+  "neutron_MiB_for_1000_in_6000_pulses": 45.26734169976906,
   "electron_upsets_per_pulse_per_chip": 0.00992699583209625,
   "electron_MiB_for_1000_in_6000_pulses": 67.15694032137907
  },
  "neutron_spectrum_behind_10cm_lead": {
-  "mean_energy_MeV": 0.8748911263798076,
+  "mean_energy_MeV": 0.9008876166500501,
   "fraction": {
-   "above_0.1_MeV": 0.9677937962274316,
-   "above_0.5_MeV": 0.657882936537474,
-   "above_1.0_MeV": 0.30124074933536255
+   "above_0.1_MeV": 0.9725235338763392,
+   "above_0.5_MeV": 0.6589301161155688,
+   "above_1.0_MeV": 0.306837717854241
   }
  },
  "sigma_fit_check": {
@@ -74,34 +74,34 @@
    "fraction_from_thermal_term": 0.00044102472046521
   },
   "W 2 cm + 10 cm lead": {
-   "neutrons_counted": 614,
-   "neutron_per_cm2_per_electron": 1.4068839703843578e-06,
+   "neutrons_counted": 15885,
+   "neutron_per_cm2_per_electron": 1.4559186885703923e-06,
    "thermal_fraction_below_0p5eV": 0.0,
-   "effective_sigma_cm2_per_bit": 1.2635381805994763e-15,
-   "upsets_per_pulse_per_chip_50cm": 0.011168822877066345,
-   "fraction_from_thermal_term": 0.0005568138595857561
+   "effective_sigma_cm2_per_bit": 1.2924772448667748e-15,
+   "upsets_per_pulse_per_chip_50cm": 0.011822811874060556,
+   "fraction_from_thermal_term": 0.0005366587654655406
   },
   "W 2 cm + 5 cm polyethylene": {
-   "neutrons_counted": 386,
-   "neutron_per_cm2_per_electron": 8.844580009256711e-07,
-   "thermal_fraction_below_0p5eV": 0.34455958549222804,
-   "effective_sigma_cm2_per_bit": 1.6351907084109012e-15,
-   "upsets_per_pulse_per_chip_50cm": 0.009086703939999673,
-   "fraction_from_thermal_term": 0.5452753981398343
+   "neutrons_counted": 1911,
+   "neutron_per_cm2_per_electron": 8.757509014346931e-07,
+   "thermal_fraction_below_0p5eV": 0.3511250654107797,
+   "effective_sigma_cm2_per_bit": 1.6109881237085753e-15,
+   "upsets_per_pulse_per_chip_50cm": 0.008864080355184495,
+   "fraction_from_thermal_term": 0.5630714151350082
   },
   "W 2 cm + 10 cm polyethylene": {
-   "neutrons_counted": 158,
-   "neutron_per_cm2_per_electron": 3.6203203146698454e-07,
-   "thermal_fraction_below_0p5eV": 0.5379746835443039,
-   "effective_sigma_cm2_per_bit": 1.9291752269632302e-15,
-   "upsets_per_pulse_per_chip_50cm": 0.004388129403949024,
-   "fraction_from_thermal_term": 0.7549596933364208
+   "neutrons_counted": 816,
+   "neutron_per_cm2_per_electron": 3.739470097177967e-07,
+   "thermal_fraction_below_0p5eV": 0.5428921568627451,
+   "effective_sigma_cm2_per_bit": 1.9724933240312895e-15,
+   "upsets_per_pulse_per_chip_50cm": 0.004634323636242908,
+   "fraction_from_thermal_term": 0.7171056005935982
   }
  },
  "neutron_models": {
   "flat 1.2 MeV value (Logan), 50 cm": {
-   "upsets_per_pulse_per_chip": 0.014231311018670985,
-   "minutes_one_chip_for_1000": 117.11265845290417,
+   "upsets_per_pulse_per_chip": 0.014727320881536717,
+   "minutes_one_chip_for_1000": 113.16835424942265,
    "chips_needed": {
     "1000": {
      "10": 12,
@@ -111,7 +111,7 @@
      "240": 1
     },
     "2000": {
-     "10": 24,
+     "10": 23,
      "30": 8,
      "60": 4,
      "120": 2,
@@ -120,8 +120,8 @@
    }
   },
   "flat 1.2 MeV value (Logan), 30 cm": {
-   "upsets_per_pulse_per_chip": 0.0395314194963083,
-   "minutes_one_chip_for_1000": 42.16055704304549,
+   "upsets_per_pulse_per_chip": 0.04090922467093533,
+   "minutes_one_chip_for_1000": 40.74060752979214,
    "chips_needed": {
     "1000": {
      "10": 5,
@@ -140,8 +140,8 @@
    }
   },
   "folded over spectrum, 50 cm": {
-   "upsets_per_pulse_per_chip": 0.011168822877066345,
-   "minutes_one_chip_for_1000": 149.22491698645698,
+   "upsets_per_pulse_per_chip": 0.011822811874060556,
+   "minutes_one_chip_for_1000": 140.97041248904256,
    "chips_needed": {
     "1000": {
      "10": 15,
@@ -151,7 +151,7 @@
      "240": 1
     },
     "2000": {
-     "10": 30,
+     "10": 29,
      "30": 10,
      "60": 5,
      "120": 3,
@@ -160,8 +160,8 @@
    }
   },
   "folded over spectrum, 30 cm": {
-   "upsets_per_pulse_per_chip": 0.031024507991850962,
-   "minutes_one_chip_for_1000": 53.720970115124494,
+   "upsets_per_pulse_per_chip": 0.03284114409461266,
+   "minutes_one_chip_for_1000": 50.749348496055305,
    "chips_needed": {
     "1000": {
      "10": 6,

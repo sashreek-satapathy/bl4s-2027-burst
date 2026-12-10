@@ -6,6 +6,24 @@ Working repo for our entry to CERN's [Beamline for Schools 2027](https://beamlin
 
 **Status.** Proposal in preparation. Deadline: 12 March 2027, 23:59 CET. No beam data exists yet; everything numerical here is simulation.
 
+## 2027 proposal format (checked 2026-12-09)
+
+From the official BL4S 2027 pages: [proposal guidelines](https://beamlineforschools.cern/proposal-submission), [FAQ](https://beamlineforschools.cern/faqs), [terms and conditions](https://beamlineforschools.cern/terms-and-conditions).
+
+| Rule | 2027 |
+|---|---|
+| Length | Up to **1000 words**, supported by diagrams or pictures |
+| Not counted | Acknowledgements, references, formulas, and a reasonable number of words inside figures |
+| Outreach section | Optional, up to **200 extra words**, on an activity we have run or will run in our community |
+| Video | Optional, one minute, summarising the proposal and introducing the team; posted on YouTube or Vimeo, link in the form. Only the written proposal is judged for the main prize; the best videos get separate awards. |
+| Template | None found; the proposal must be a **PDF**, in English |
+| How to submit | Online form at [beamlineforschools.cern/registration-2027](https://beamlineforschools.cern/registration-2027/), open 1 Dec 2026 – **12 Mar 2027, 23:59 CET** |
+| Team | At least **5 students** to be able to win (smaller teams can enter but not win); at most 9 travel. Members aged 16–19 at secondary/high school or in a gap year. Under-16s may join anonymously or with parental consent, but only students aged 16 on the trip's first day travel. |
+| Coach | An adult, preferably a teacher; advises, but the students write the proposal |
+| Winners | Told in June; experiments in late September 2027 at CERN (CLEAR), DESY or ELSA |
+
+Still unknown: what the submission form asks for beyond the PDF and video link. Check it once someone opens the form.
+
 ## Project tracker
 
 Everything left until submission, with due dates and a live progress meter: see the pinned **BURST tracker** issue in this repo's Issues tab. Nobody is assigned; pick an open task, say so in the team chat, tick it when done.

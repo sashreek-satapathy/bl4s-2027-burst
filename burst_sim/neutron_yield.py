@@ -38,8 +38,9 @@ def calculate_neutron_yield():
     above_10_mev = (
         side["neutron_above_10MeV_per_cm2"] * electrons
     )
-    above_10_mev_relative_error = 1.0  
-    # Approx. 100%: based on ~1 simulated neutron
+    # Poisson error from the number of simulated neutrons above 10 MeV
+    n_above_10 = side.get("neutrons_above_10MeV_counted", 0)
+    above_10_mev_relative_error = 1 / n_above_10 ** 0.5 if n_above_10 else float("inf")
     # Note: rate_calc.py uses neutron fluence to estimate
     # the resulting memory upsets. This script only estimates
     # the neutron yield and fluence.
@@ -54,7 +55,8 @@ def calculate_neutron_yield():
     print(f"Side neutron fluence: {side_fluence:.2f} n/cm2")
     print(f"Neutrons above 1 MeV: {above_1_mev:.2f} n/cm2")
     print(f"Neutrons above 10 MeV: {above_10_mev:.2f} n/cm2")
-    print("Approx. statistical uncertainty above 10 MeV: 100% (~1 simulated neutron)")
+    print(f"Statistical uncertainty above 10 MeV: {above_10_mev_relative_error:.0%} "
+          f"({n_above_10} simulated neutrons)")
     print("\nNOTE: These estimates use assumed beam parameters.")
 
 if __name__ == "__main__":

@@ -1,0 +1,68 @@
+signal,group,board_side,cable_pair,rj45_pins,nucleo_side_part,nucleo_pin,nucleo_function,notes
+A0,SRAM address,U1 SN74LV4040A Q1 -> SRAM0 & SRAM1 A0,-,-,-,-,-,U1 = low 12 bits
+A1,SRAM address,U1 SN74LV4040A Q2 -> SRAM0 & SRAM1 A1,-,-,-,-,-,U1 = low 12 bits
+A2,SRAM address,U1 SN74LV4040A Q3 -> SRAM0 & SRAM1 A2,-,-,-,-,-,U1 = low 12 bits
+A3,SRAM address,U1 SN74LV4040A Q4 -> SRAM0 & SRAM1 A3,-,-,-,-,-,U1 = low 12 bits
+A4,SRAM address,U1 SN74LV4040A Q5 -> SRAM0 & SRAM1 A4,-,-,-,-,-,U1 = low 12 bits
+A5,SRAM address,U1 SN74LV4040A Q6 -> SRAM0 & SRAM1 A5,-,-,-,-,-,U1 = low 12 bits
+A6,SRAM address,U1 SN74LV4040A Q7 -> SRAM0 & SRAM1 A6,-,-,-,-,-,U1 = low 12 bits
+A7,SRAM address,U1 SN74LV4040A Q8 -> SRAM0 & SRAM1 A7,-,-,-,-,-,U1 = low 12 bits
+A8,SRAM address,U1 SN74LV4040A Q9 -> SRAM0 & SRAM1 A8,-,-,-,-,-,U1 = low 12 bits
+A9,SRAM address,U1 SN74LV4040A Q10 -> SRAM0 & SRAM1 A9,-,-,-,-,-,U1 = low 12 bits
+A10,SRAM address,U1 SN74LV4040A Q11 -> SRAM0 & SRAM1 A10,-,-,-,-,-,U1 = low 12 bits
+A11,SRAM address,U1 SN74LV4040A Q12 -> SRAM0 & SRAM1 A11,-,-,-,-,-,U1 = low 12 bits; Q12 (A11) also clocks U2
+A12,SRAM address,U2 SN74LV4040A Q1 -> SRAM0 & SRAM1 A12,-,-,-,-,-,U2 CLK = U1 Q12 (A11); U2 Q10-Q12 unused
+A13,SRAM address,U2 SN74LV4040A Q2 -> SRAM0 & SRAM1 A13,-,-,-,-,-,
+A14,SRAM address,U2 SN74LV4040A Q3 -> SRAM0 & SRAM1 A14,-,-,-,-,-,
+A15,SRAM address,U2 SN74LV4040A Q4 -> SRAM0 & SRAM1 A15,-,-,-,-,-,
+A16,SRAM address,U2 SN74LV4040A Q5 -> SRAM0 & SRAM1 A16,-,-,-,-,-,
+A17,SRAM address,U2 SN74LV4040A Q6 -> SRAM0 & SRAM1 A17,-,-,-,-,-,
+A18,SRAM address,U2 SN74LV4040A Q7 -> SRAM0 & SRAM1 A18,-,-,-,-,-,
+A19,SRAM address,U2 SN74LV4040A Q8 -> SRAM0 & SRAM1 A19,-,-,-,-,-,
+A20,SRAM address,U2 SN74LV4040A Q9 -> SRAM0 & SRAM1 A20,-,-,-,-,-,
+DQ0,SRAM data,SRAM0 & SRAM1 DQ0 -> U4 SN74LV165A input A; <- U5 SN74LV595A QA,-,-,-,-,-,
+DQ1,SRAM data,SRAM0 & SRAM1 DQ1 -> U4 SN74LV165A input B; <- U5 SN74LV595A QB,-,-,-,-,-,
+DQ2,SRAM data,SRAM0 & SRAM1 DQ2 -> U4 SN74LV165A input C; <- U5 SN74LV595A QC,-,-,-,-,-,
+DQ3,SRAM data,SRAM0 & SRAM1 DQ3 -> U4 SN74LV165A input D; <- U5 SN74LV595A QD,-,-,-,-,-,
+DQ4,SRAM data,SRAM0 & SRAM1 DQ4 -> U4 SN74LV165A input E; <- U5 SN74LV595A QE,-,-,-,-,-,
+DQ5,SRAM data,SRAM0 & SRAM1 DQ5 -> U4 SN74LV165A input F; <- U5 SN74LV595A QF,-,-,-,-,-,
+DQ6,SRAM data,SRAM0 & SRAM1 DQ6 -> U4 SN74LV165A input G; <- U5 SN74LV595A QG,-,-,-,-,-,
+DQ7,SRAM data,SRAM0 & SRAM1 DQ7 -> U4 SN74LV165A input H; <- U5 SN74LV595A QH,-,-,-,-,-,
+DQ8,SRAM data,SRAM0 & SRAM1 DQ8 -> U3 SN74LV165A input A; <- U6 SN74LV595A QA,-,-,-,-,-,
+DQ9,SRAM data,SRAM0 & SRAM1 DQ9 -> U3 SN74LV165A input B; <- U6 SN74LV595A QB,-,-,-,-,-,
+DQ10,SRAM data,SRAM0 & SRAM1 DQ10 -> U3 SN74LV165A input C; <- U6 SN74LV595A QC,-,-,-,-,-,
+DQ11,SRAM data,SRAM0 & SRAM1 DQ11 -> U3 SN74LV165A input D; <- U6 SN74LV595A QD,-,-,-,-,-,
+DQ12,SRAM data,SRAM0 & SRAM1 DQ12 -> U3 SN74LV165A input E; <- U6 SN74LV595A QE,-,-,-,-,-,
+DQ13,SRAM data,SRAM0 & SRAM1 DQ13 -> U3 SN74LV165A input F; <- U6 SN74LV595A QF,-,-,-,-,-,
+DQ14,SRAM data,SRAM0 & SRAM1 DQ14 -> U3 SN74LV165A input G; <- U6 SN74LV595A QG,-,-,-,-,-,
+DQ15,SRAM data,SRAM0 & SRAM1 DQ15 -> U3 SN74LV165A input H; <- U6 SN74LV595A QH,-,-,-,-,-,MSB-first: SPI reads DQ15 first
+"UB#, LB#",SRAM control,"SRAM0 & SRAM1 UB#, LB# tied to GND",-,-,-,-,-,always access all 16 bits
+CE2 (if present),SRAM control,tie high,-,-,-,-,-,check the ISSI datasheet: only some packages have a second chip enable
+'165 chain,board logic,U4 QH -> U3 SER; U3 QH -> SDO driver; CLK INH tied low,-,-,-,-,-,"U3 = high byte, U4 = low byte"
+'595 chain,board logic,SDI -> U5 SER; U5 QH' -> U6 SER; SRCLR tied high,-,-,-,-,-,"U6 = high byte, U5 = low byte"
+SCLK,"cable, to board","U3,U4 CLK and U5,U6 SRCLK",C1 P2,1-2,Drv1 AM26LV31E ch1,PC10,SPI3_SCK (AF6),same cable as SDO: equal out-and-back length
+SDO,"cable, from board",U3 QH -> board AM26LV31E ch1,C1 P3,3-6,Rcv1 AM26LV32E ch1,PC11,SPI3_MISO (AF6),SPI mode 0 (CPOL=0, CPHA=0): the Nucleo samples on the rising edge, the same edge on which the '165 shifts (see OPTION_B timing)
+SDI,"cable, to board",U5 SER,C1 P1,4-5,Drv1 AM26LV31E ch2,PC12,SPI3_MOSI (AF6),same cable as SCLK (write skew)
+RCLK,"cable, to board","U5,U6 RCLK",C1 P4,7-8,Drv1 AM26LV31E ch3,PE9,GPIO out,
+ACLK,"cable, to board",U1 CLK,C2 P2,1-2,Drv1 AM26LV31E ch4,PE2,GPIO out,idle high; falling edge steps the address
+PL,"cable, to board","U3,U4 SH/LD",C2 P3,3-6,Drv2 AM26LV31E ch1,PE8,GPIO out,same cable as ACLK; >= 190 ns after ACLK
+ARST,"cable, to board","U1,U2 CLR",C2 P1,4-5,Drv2 AM26LV31E ch2,PE3,GPIO out,high = address held at 0 (failsafe)
+DOE,"cable, to board","U5,U6 OE",C2 P4,7-8,Drv2 AM26LV31E ch3,PE10,GPIO out,high = '595s off the bus (failsafe)
+CE0,"cable, to board",SRAM0 CE#,C3 P2,1-2,Drv2 AM26LV31E ch4,PE4,GPIO out,high = deselected (failsafe)
+CE1,"cable, to board",SRAM1 CE#,C3 P3,3-6,Drv3 AM26LV31E ch1,PE5,GPIO out,high = deselected (failsafe)
+OE,"cable, to board",SRAM0 & SRAM1 OE#,C3 P1,4-5,Drv3 AM26LV31E ch2,PE6,GPIO out,high = off (failsafe)
+WE,"cable, to board",SRAM0 & SRAM1 WE#,C3 P4,7-8,Drv3 AM26LV31E ch3,PE7,GPIO out,high = no write (failsafe); never low while ACLK ripples
+SDO2 (optional),"cable, from board","second '165 chain output, if split into 2 x 8 bits",C4 P2,1-2,Rcv1 AM26LV32E ch2,PB14 -> not used,reserved,leave unconnected for now: PB14 is LD3; if needed use SPI2_MISO on PC2 (AF5)
+1-Wire,"cable, both","DS18B20 DQ (plain pair, no transceiver)",C4 P3,3-6,4.7 kohm pull-up to 3.3 V,PG9,GPIO open-drain,pair = DQ + GND
+spare,"cable, -",-,C4 P1,4-5,Drv3 AM26LV31E ch4 (spare),-,-,spare driver channel
+spare,"cable, -",-,C4 P4,7-8,Rcv1 AM26LV32E ch3-4 (spare),-,-,spare receiver channels; one could take a CERN trigger
+SRAM0_EN,power,-,-,-,TPS2553-1 #0 EN,PF12,GPIO out,high = SRAM0 powered
+SRAM1_EN,power,-,-,-,TPS2553-1 #1 EN,PF13,GPIO out,
+SRAM0_FAULT#,power,-,-,-,TPS2553-1 #0 FAULT (open drain),PF14,"GPIO in, pull-up, EXTI",hard current limit tripped
+SRAM1_FAULT#,power,-,-,-,TPS2553-1 #1 FAULT (open drain),PF15,"GPIO in, pull-up, EXTI",
+I2C_SCL,current,-,-,-,INA226 #0 (addr 0x40) and #1 (0x41) SCL,PB8,I2C1_SCL (AF4),Arduino D15
+I2C_SDA,current,-,-,-,INA226 #0 and #1 SDA,PB9,I2C1_SDA (AF4),Arduino D14
+INA0_ALERT#,current,-,-,-,INA226 #0 ALERT (open drain),PG2,"GPIO in, pull-up, EXTI",latch-up candidate
+INA1_ALERT#,current,-,-,-,INA226 #1 ALERT (open drain),PG3,"GPIO in, pull-up, EXTI",
+TRIG_IN,beam,-,-,-,"CERN trigger, via level converter (form unknown)",PA0,"TIM2_ETR (AF1), hardware pulse count",only if CERN gives a trigger
+Drivers EN,cable,-,-,-,AM26LV31E G (enable) on all 3 drivers,-,tie to 3.3 V,keep drivers always on; the failsafe is on the board side
