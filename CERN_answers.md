@@ -14,7 +14,18 @@ Every answer from CERN or the BL4S organisers goes here: date, question, answer,
 | 2026-11-20 | Getting irradiated boards back | Boards are declared radioactive and may not come back; at minimum they need a cool-down | same |
 | 2026-11-20 | Flux references | The CERN R2E team; author Lerner | same |
 
-Still waiting on the follow-up questions in section 4.
+| 2026-12-11 | May the readout controller sit in a shielded box 2–3 m from the beam? | "It is OK to have a laptop close to the memory boards." How close, and behind what shielding, is not stated. | M. Joos, same ticket (reply to our 21 Nov follow-up) |
+| 2026-12-11 | What cabling exists to the control room? | CERN provides the cabling; there is also WiFi | same |
+| 2026-12-11 | Which R2E papers? | Giuseppe Lerner's publications ([ResearchGate profile](https://www.researchgate.net/profile/Giuseppe-Lerner)). We already use Lerner et al. 2023 (IEEE TNS 70(8) 1572) for validation. | same |
+| 2026-12-11 | Trigger signal and per-pulse charge file? | A trigger is available. The charge per pulse comes from the CLEAR settings, within some error range, so it is not a measured value for each pulse. Total dose can be measured with radiochromic films. | same |
+| 2026-12-11 | What does Radiation Protection need? | The total dose is the most important parameter | same |
+
+### What the 11 Dec answers change
+
+- **Readout placement:** Option C (controller next to the boards, outside the direct beam) is now possible, since a laptop may sit close to the boards and CERN provides cabling and WiFi. The team chose Option C on 11 Dec without asking how close is allowed; see `hardware/OPTION_B.md` for the risks and the fallback.
+- **Per-pulse charge:** each pulse's charge is known only from the machine settings, not measured. Our time test assumed measured per-pulse charge: without it, pulse-to-pulse jitter can fake clustering in time (preliminary results, section 1). The spatial test, which carries the experiment, does not depend on it. We should ask how large the jitter is and whether any per-pulse monitor reading can be logged.
+- **Trigger:** available, so the firmware can count pulses from it. We still need its type (TTL or NIM) and timing.
+- **Radiation Protection:** total dose comes first. The "dose per hour at the board" task (issue 03) becomes the priority simulation, and the radiochromic films let us check it against a measurement.
 
 ## 2. From the 2027 Beams & Detectors document
 
@@ -35,8 +46,8 @@ Source: [Beams_Detectors__BL4S_2027.pdf](https://beamlineforschools.cern/wp-cont
 | Magnets | None possible at CLEAR (no space) | 17 |
 | Detectors at CERN | Scintillators, TimePix3, radiochromic film, YAG screen with camera. No calorimeter or beam telescope. | 20 |
 | Converters, shielding blocks | not stated (the ticket answer above covers them) | – |
-| Trigger or timing signal for users | not stated | – |
-| Cable distance to the control room | not stated (the ticket says about 20 m) | – |
+| Trigger or timing signal for users | not stated in the document; the ticket (11 Dec) says a trigger is available | – |
+| Cable distance to the control room | not stated; the ticket says about 20 m, and CERN provides the cabling | – |
 
 ## 3. Our assumptions compared with CERN's numbers
 
@@ -54,15 +65,17 @@ The assumptions are those in `burst_sim/rate_calc.py` and `flux_sim.py`.
 | Board 30–50 cm from the converter, at 90° | | **Fits**: the area is about 1 m × 1 m, so 50 cm to the side is near the edge. The converter, lead and boards must all fit inside it. |
 | Concrete hall in the room-return estimate | 10 × 4 × 3 m, 50 cm walls | **Unknown**: ask for the CLEAR hall size and wall material |
 
-## 4. Questions still to send
+## 4. Questions we did not send
 
-1. May the readout controller sit in a shielded box 2–3 m from the beam (Option C), or must everything except the memory boards stay 20 m away (Option B)?
-2. What cabling exists between the beam area and the control room (type, length, free channels)? Can we lay four Cat6 cables and one power cable?
-3. Which R2E papers did you mean (author Lerner)?
-4. Is a trigger or timing signal available to users, and is the per-pulse charge logged to a file we can get afterwards?
-5. What does Radiation Protection need in the proposal?
-6. What thickness and size are the tungsten converters? Which shielding blocks exist (lead, polyethylene, borated polyethylene, boron carbide or cadmium sheet) and in what sizes?
-7. Can the beam be defocused to about 1 cm diameter at the board for the direct-beam run, and can the charge be set reliably at 0.01–0.05 nC per pulse?
-8. Inside the 1 m × 1 m area: may the boards sit about 30–50 cm to the side of the converter, and can lead or polyethylene blocks stand between them?
-9. What are the inside dimensions of the CLEAR experimental hall and what are its walls made of (standard or borated concrete)? We need this to estimate neutrons scattered back from the walls.
-10. How much beam time does a team typically get?
+Questions 1–5 of the earlier list were sent on 21 Nov and answered on 11 Dec (section 1).
+
+**Not sent.** On 11 Dec the team decided to stop contacting CERN and to go ahead with Option C (`hardware/OPTION_B.md`). The questions below stay unanswered, so our values for them remain assumptions:
+
+1. How close to the boards may the controller and laptop be, and behind what shielding? Would they be declared radioactive afterwards?
+2. How large is the pulse-to-pulse charge variation at fixed settings? Can any per-pulse beam monitor reading be logged with a timestamp?
+3. What kind of trigger signal is it (TTL or NIM, pulse width, timing relative to the beam)?
+4. What thickness and size are the tungsten converters? Which shielding blocks exist (lead, polyethylene, borated polyethylene, boron carbide or cadmium sheet) and in what sizes?
+5. Can the beam be defocused to about 1 cm diameter at the board for the direct-beam run, and can the charge be set reliably at 0.01–0.05 nC per pulse?
+6. Inside the 1 m × 1 m area: may the boards sit about 30–50 cm to the side of the converter, with lead or polyethylene blocks between them?
+7. What are the inside dimensions of the CLEAR experimental hall, and what are its walls made of (standard or borated concrete)?
+8. How much beam time does a team typically get?
