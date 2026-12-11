@@ -1,3 +1,25 @@
+# Readout decision: Option C (decided 2026-12-11)
+
+**We go with Option C: the readout controller sits in a shielded box near the memory boards, not 20 m away.**
+
+On 11 Dec CERN answered our ticket that "it is OK to have a laptop close to the memory boards". They said they provide the cabling and there is WiFi. They did not say how close. The team decided the same day to stop contacting CERN and to plan on Option C.
+
+**What changes:**
+- The NUCLEO-F429ZI sits in a box behind lead, outside the direct beam, about 2–3 m from the boards. The laptop goes further away and connects over CERN's cabling or WiFi.
+- No 20 m Cat6 run, so the RS-422 line drivers and receivers are no longer needed.
+- How the board talks to the controller over 2–3 m is still to choose:
+  - **Keep the simple board below** (counter + shift registers, about 12 signals). It works over 2–3 m without line drivers, and the shorter cable allows a faster shift clock, so a sweep takes seconds rather than 28 s. The pin map in `pin_map.csv` stays valid apart from the transceivers.
+  - **Wire the SRAMs straight to the Nucleo's memory bus (FMC).** A sweep then takes about 1 s, but it needs about 40 signals through a 2–3 m cable and a large connector on a disposable board. Check signal quality on the bench before choosing it.
+
+**Risks we accept:**
+- The controller is closer to the beam, so it can be upset or reset. The watchdog, `reset` status and re-read rule in the firmware tasks cover this.
+- Anything near the beam may be declared radioactive and kept at CERN. Treat the controller box as disposable and keep the laptop as far away as the cabling allows.
+- CERN never confirmed the distance. If they ask us to move the controller on the day, the simple board below still works over 20 m once RS-422 drivers are added. Keep space for them on the board.
+
+The original Option B note follows for reference.
+
+---
+
 # Option B: a simple memory board, 20 m from the readout
 
 This is the plan to use while we wait for CERN to say whether a shielded controller box near the beam is allowed (Option C). The memory board in the beam holds no processor, only simple logic chips. The Nucleo sits about 20 m away and sends about a dozen signals over differential twisted pairs.

@@ -22,7 +22,7 @@ Every answer from CERN or the BL4S organisers goes here: date, question, answer,
 
 ### What the 11 Dec answers change
 
-- **Readout placement:** Option C (controller next to the boards, outside the direct beam) is now possible, since a laptop may sit close to the boards and CERN provides cabling and WiFi. Before we switch, we need to know how close "close" is and whether a laptop or controller near the beam is declared radioactive afterwards.
+- **Readout placement:** Option C (controller next to the boards, outside the direct beam) is now possible, since a laptop may sit close to the boards and CERN provides cabling and WiFi. The team chose Option C on 11 Dec without asking how close is allowed; see `hardware/OPTION_B.md` for the risks and the fallback.
 - **Per-pulse charge:** each pulse's charge is known only from the machine settings, not measured. Our time test assumed measured per-pulse charge: without it, pulse-to-pulse jitter can fake clustering in time (preliminary results, section 1). The spatial test, which carries the experiment, does not depend on it. We should ask how large the jitter is and whether any per-pulse monitor reading can be logged.
 - **Trigger:** available, so the firmware can count pulses from it. We still need its type (TTL or NIM) and timing.
 - **Radiation Protection:** total dose comes first. The "dose per hour at the board" task (issue 03) becomes the priority simulation, and the radiochromic films let us check it against a measurement.
@@ -65,9 +65,11 @@ The assumptions are those in `burst_sim/rate_calc.py` and `flux_sim.py`.
 | Board 30–50 cm from the converter, at 90° | | **Fits**: the area is about 1 m × 1 m, so 50 cm to the side is near the edge. The converter, lead and boards must all fit inside it. |
 | Concrete hall in the room-return estimate | 10 × 4 × 3 m, 50 cm walls | **Unknown**: ask for the CLEAR hall size and wall material |
 
-## 4. Questions still to send
+## 4. Questions we did not send
 
-Questions 1–5 of the earlier list were sent on 21 Nov and answered on 11 Dec (section 1). Still open:
+Questions 1–5 of the earlier list were sent on 21 Nov and answered on 11 Dec (section 1).
+
+**Not sent.** On 11 Dec the team decided to stop contacting CERN and to go ahead with Option C (`hardware/OPTION_B.md`). The questions below stay unanswered, so our values for them remain assumptions:
 
 1. How close to the boards may the controller and laptop be, and behind what shielding? Would they be declared radioactive afterwards?
 2. How large is the pulse-to-pulse charge variation at fixed settings? Can any per-pulse beam monitor reading be logged with a timestamp?
