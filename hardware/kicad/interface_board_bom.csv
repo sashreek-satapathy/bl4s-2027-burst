@@ -1,0 +1,42 @@
+ref,value,kicad_symbol,kicad_footprint,purpose
+A1,NUCLEO144-F429ZI,MCU_Module:NUCLEO144-F429ZI,Module:ST_Morpho_Connector_144_STLink,"Nucleo plugs in on the ST morpho headers; symbol pins 1-72 = CN11, 73-144 = CN12"
+J1,IDC 2x20,Connector_Generic:Conn_02x20_Odd_Even,Connector_IDC:IDC-Header_2x20_P2.54mm_Vertical,cable to the memory board (same pinout as memory board J1)
+J2,TRIG,Connector_Generic:Conn_01x02,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,"optional CERN trigger; signal form unknown, level conversion still to add"
+R1,33R,Device:R,Resistor_SMD:R_0603_1608Metric,series termination at the driver
+R2,33R,Device:R,Resistor_SMD:R_0603_1608Metric,series termination at the driver
+R3,33R,Device:R,Resistor_SMD:R_0603_1608Metric,series termination at the driver
+R4,33R,Device:R,Resistor_SMD:R_0603_1608Metric,series termination at the driver
+R5,33R,Device:R,Resistor_SMD:R_0603_1608Metric,series termination at the driver
+R6,33R,Device:R,Resistor_SMD:R_0603_1608Metric,series termination at the driver
+R7,33R,Device:R,Resistor_SMD:R_0603_1608Metric,series termination at the driver
+R8,33R,Device:R,Resistor_SMD:R_0603_1608Metric,series termination at the driver
+R9,33R,Device:R,Resistor_SMD:R_0603_1608Metric,series termination at the driver
+R10,33R,Device:R,Resistor_SMD:R_0603_1608Metric,series termination at the driver
+R11,33R,Device:R,Resistor_SMD:R_0603_1608Metric,series termination at the driver
+U1,AP2112K-3.3,Regulator_Linear:AP2112K-3.3,Package_TO_SOT_SMD:SOT-23-5,"3.3 V rail for the memory board only, so a latch-up cannot brown out the Nucleo"
+C1,1u,Device:C,Capacitor_SMD:C_0603_1608Metric,U1 input
+C2,10u,Device:C,Capacitor_SMD:C_0805_2012Metric,U1 output
+U2,TPS2553DBV,burst:TPS2553DBV,Package_TO_SOT_SMD:SOT-23-6,"SRAM0 load switch, about 100-130 mA limit"
+R12,232k 1%,Device:R,Resistor_SMD:R_0603_1608Metric,sets the TPS2553 limit to about 117 mA nominal (datasheet: 15k-232k allowed)
+R14,0R5 1%,Device:R,Resistor_SMD:R_0603_1608Metric,current shunt for SRAM0: 0.5 ohm gives 59 mV at 117 mA (INA226 full scale 81.9 mV)
+U4,INA226,Sensor_Energy:INA226,Package_SO:VSSOP-10_3x3mm_P0.5mm,"SRAM0 current monitor, I2C address 0x40"
+R16,100k,Device:R,Resistor_SMD:R_0603_1608Metric,EN pulled high: SRAM stays powered (and keeps its pattern) through a Nucleo reset
+R18,10k,Device:R,Resistor_SMD:R_0603_1608Metric,open-drain pull-up
+R20,10k,Device:R,Resistor_SMD:R_0603_1608Metric,open-drain pull-up
+C3,100n,Device:C,Capacitor_SMD:C_0603_1608Metric,U2 input
+C5,1u,Device:C,Capacitor_SMD:C_0603_1608Metric,U2 output
+C7,100n,Device:C,Capacitor_SMD:C_0603_1608Metric,U4 VS
+U3,TPS2553DBV,burst:TPS2553DBV,Package_TO_SOT_SMD:SOT-23-6,"SRAM1 load switch, about 100-130 mA limit"
+R13,232k 1%,Device:R,Resistor_SMD:R_0603_1608Metric,sets the TPS2553 limit to about 117 mA nominal (datasheet: 15k-232k allowed)
+R15,0R5 1%,Device:R,Resistor_SMD:R_0603_1608Metric,current shunt for SRAM1: 0.5 ohm gives 59 mV at 117 mA (INA226 full scale 81.9 mV)
+U5,INA226,Sensor_Energy:INA226,Package_SO:VSSOP-10_3x3mm_P0.5mm,"SRAM1 current monitor, I2C address 0x41"
+R17,100k,Device:R,Resistor_SMD:R_0603_1608Metric,EN pulled high: SRAM stays powered (and keeps its pattern) through a Nucleo reset
+R19,10k,Device:R,Resistor_SMD:R_0603_1608Metric,open-drain pull-up
+R21,10k,Device:R,Resistor_SMD:R_0603_1608Metric,open-drain pull-up
+C4,100n,Device:C,Capacitor_SMD:C_0603_1608Metric,U3 input
+C6,1u,Device:C,Capacitor_SMD:C_0603_1608Metric,U3 output
+C8,100n,Device:C,Capacitor_SMD:C_0603_1608Metric,U5 VS
+R22,4k7,Device:R,Resistor_SMD:R_0603_1608Metric,I2C pull-up
+R23,4k7,Device:R,Resistor_SMD:R_0603_1608Metric,I2C pull-up
+R24,4k7,Device:R,Resistor_SMD:R_0603_1608Metric,1-Wire pull-up for the DS18B20 on the memory board
+R25,1k,Device:R,Resistor_SMD:R_0603_1608Metric,series protection on the trigger input (PA0)
