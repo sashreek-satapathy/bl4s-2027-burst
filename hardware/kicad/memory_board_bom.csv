@@ -1,0 +1,32 @@
+ref,value,kicad_symbol,kicad_footprint,purpose
+J1,IDC 2x20,Connector_Generic:Conn_02x20_Odd_Even,Connector_IDC:IDC-Header_2x20_P2.54mm_Vertical,cable to the interface board
+U1,SN74LV4040A,4xxx:4040,Package_SO:TSSOP-16_4.4x5mm_P0.65mm,address bits A0-A11; Q11 (A11) also clocks U2
+U2,SN74LV4040A,4xxx:4040,Package_SO:TSSOP-16_4.4x5mm_P0.65mm,address bits A12-A20; Q9-Q11 unused
+U3,SN74LV165A,74xx:74HC165,Package_SO:TSSOP-16_4.4x5mm_P0.65mm,"read shift register, high byte DQ8-DQ15; QH drives SDO (DQ15 first)"
+U4,SN74LV165A,74xx:74HC165,Package_SO:TSSOP-16_4.4x5mm_P0.65mm,"read shift register, low byte DQ0-DQ7; QH feeds U3 SER; its SER tied low"
+U5,SN74LV595A,74xx:74HC595,Package_SO:TSSOP-16_4.4x5mm_P0.65mm,"write shift register, low byte DQ0-DQ7; QH' feeds U6 SER"
+U6,SN74LV595A,74xx:74HC595,Package_SO:TSSOP-16_4.4x5mm_P0.65mm,"write shift register, high byte DQ8-DQ15; QH' unused"
+U7,IS61WV204816BLL-10TLI,burst:IS61WV204816BLL-10TLI,Package_SO:TSOP-I-48_18.4x12mm_P0.5mm,SRAM0; powered only from VSRAM0; UB#/LB# tied low
+U8,IS61WV204816BLL-10TLI,burst:IS61WV204816BLL-10TLI,Package_SO:TSOP-I-48_18.4x12mm_P0.5mm,SRAM1; powered only from VSRAM1; UB#/LB# tied low
+U9,DS18B20,Sensor_Temperature:DS18B20,Package_TO_SOT_THT:TO-92_Inline,board temperature; pull-up is on the interface board
+R1,33R,Device:R,Resistor_SMD:R_0603_1608Metric,series termination at the SDO driver (U3 QH)
+R2,10k,Device:R,Resistor_SMD:R_0603_1608Metric,failsafe: address counter held at 0 when the line is undriven
+R3,10k,Device:R,Resistor_SMD:R_0603_1608Metric,failsafe: '595 outputs off the data bus
+R4,10k,Device:R,Resistor_SMD:R_0603_1608Metric,failsafe: SRAM outputs off
+R5,10k,Device:R,Resistor_SMD:R_0603_1608Metric,failsafe: no write
+R6,10k,Device:R,Resistor_SMD:R_0603_1608Metric,failsafe: SRAM0 deselected; pulled to its own rail so it is not back-powered
+R7,10k,Device:R,Resistor_SMD:R_0603_1608Metric,failsafe: SRAM1 deselected; pulled to its own rail
+C1,100n,Device:C,Capacitor_SMD:C_0603_1608Metric,decoupling at U1 pin 16
+C2,100n,Device:C,Capacitor_SMD:C_0603_1608Metric,decoupling at U2 pin 16
+C3,100n,Device:C,Capacitor_SMD:C_0603_1608Metric,decoupling at U3 pin 16
+C4,100n,Device:C,Capacitor_SMD:C_0603_1608Metric,decoupling at U4 pin 16
+C5,100n,Device:C,Capacitor_SMD:C_0603_1608Metric,decoupling at U5 pin 16
+C6,100n,Device:C,Capacitor_SMD:C_0603_1608Metric,decoupling at U6 pin 16
+C7,100n,Device:C,Capacitor_SMD:C_0603_1608Metric,U7 pin 12
+C8,100n,Device:C,Capacitor_SMD:C_0603_1608Metric,U7 pin 36
+C9,100n,Device:C,Capacitor_SMD:C_0603_1608Metric,U8 pin 12
+C10,100n,Device:C,Capacitor_SMD:C_0603_1608Metric,U8 pin 36
+C11,10u,Device:C,Capacitor_SMD:C_0805_2012Metric,bulk at J1
+C12,10u,Device:C,Capacitor_SMD:C_0805_2012Metric,bulk at J1
+C13,10u,Device:C,Capacitor_SMD:C_0805_2012Metric,bulk at J1
+C14,100n,Device:C,Capacitor_SMD:C_0603_1608Metric,U9 (DS18B20)

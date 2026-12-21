@@ -1,0 +1,21 @@
+(kicad_sch (version 20230121) (generator eeschema)
+
+  (uuid 002f3cad-904a-4f59-9be3-dc2e78ad7912)
+
+  (paper "A3")
+
+  (title_block
+    (title "BURST interface board (Nucleo-F429ZI shield)")
+    (date "2026-12-21")
+    (rev "0")
+    (company "BURST, BL4S 2027")
+    (comment 1 "Readout Option C. Connections: hardware/kicad/README.md")
+  )
+
+  (lib_symbols
+  )
+
+  (sheet_instances
+    (path "/" (page "1"))
+  )
+)

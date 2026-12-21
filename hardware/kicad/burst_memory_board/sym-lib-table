@@ -1,0 +1,3 @@
+(sym_lib_table
+  (lib (name "burst")(type "KiCad")(uri "${KIPRJMOD}/../lib/burst.kicad_sym")(options "")(descr "BURST parts not in the KiCad library"))
+)
