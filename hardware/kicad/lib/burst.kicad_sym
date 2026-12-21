@@ -5,7 +5,7 @@
     (property "Footprint" "Package_SO:TSOP-I-48_18.4x12mm_P0.5mm" (at 0 -41.10 0) (effects (font (size 1.27 1.27)) hide))
     (property "Datasheet" "https://www.issi.com/WW/pdf/61-64WV204816ALL-BLL.pdf" (at 0 -43.10 0) (effects (font (size 1.27 1.27)) hide))
     (property "ki_keywords" "SRAM 2Mx16 ISSI" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
-    (property "ki_description" "32 Mbit (2M x 16) asynchronous SRAM, 3.3 V, 10 ns, TSOP-I-48. PIN NUMBERS NOT YET CHECKED AGAINST THE ISSI DATASHEET." (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+    (property "ki_description" "32 Mbit (2M x 16) asynchronous SRAM, 3.3 V, 10 ns, TSOP-I-48. Pinout checked against ISSI datasheet Rev. A3 (02/21/2023), page 2." (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
     (property "ki_fp_filters" "TSOP*I*48*" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
     (symbol "IS61WV204816BLL-10TLI_0_1"
       (rectangle (start -6.35 38.10) (end 6.35 -38.10) (stroke (width 0.254) (type default)) (fill (type background)))
