@@ -1,6 +1,20 @@
 # BURST readout hardware: connection details (Option C)
 
-This is the full wiring for the two boards, so you can draw the schematics and lay out the PCBs yourself in KiCad. Every pin of every part is listed in the CSV files next to this note; this page gives the same information in a form that is easier to draw from.
+Both boards are designed: the schematics are drawn, the PCBs are placed and routed, and the files to order them are in each project's `fab/` folder. This page is the wiring reference behind them. Every pin of every part is listed in the CSV files next to it.
+
+## Design status (28 Dec 2026)
+
+| Board | Size | Layers | DRC | Order files |
+|---|---|---|---|---|
+| Memory board | 100 × 80 mm, 4 × M3 holes | 2 | 0 errors, 0 unconnected | `burst_memory_board/fab/` |
+| Interface board (Nucleo-144 shield) | 71.5 × 124 mm, follows the morpho headers | 2 | 0 errors, 0 unconnected (1 expected warning, below) | `burst_interface_board/fab/` |
+
+- Both schematics were checked pin by pin: the netlist KiCad exports from each matches the connections CSV exactly.
+- Each `fab/` folder holds the Gerber + drill zip for the board maker, a PDF of the schematic, and a pick-and-place file for assembly.
+- Rules: 0.2 mm signal tracks, 0.3 mm supply tracks, 0.18 mm clearance, 0.6/0.3 mm vias, GND poured on both layers. Any standard 2-layer service can make that.
+- The tracks are autorouted (Freerouting). They are electrically complete and pass DRC, but give the layout a look in KiCad before ordering.
+- The interface board's one DRC warning, "footprint does not match library", is on the Nucleo connector footprint (A1). Its courtyard and silkscreen outline were cut down to the two header strips, so that parts can sit on the shield above the Nucleo. Don't "update footprint from library" on A1, or that outline comes back.
+- The files were saved with KiCad 7. KiCad 8 and 9 open them and upgrade them when you save.
 
 It follows the Option C decision in [`../OPTION_B.md`](../OPTION_B.md): the Nucleo sits in a shielded box 2–3 m from the memory boards, and the memory board keeps the simple counter-and-shift-register design. The RS-422 transceivers of the Option B pin map are gone; everything else in [`../pin_map.csv`](../pin_map.csv) (Nucleo pins, chip roles, shift order) is unchanged.
 
@@ -8,13 +22,12 @@ It follows the Option C decision in [`../OPTION_B.md`](../OPTION_B.md): the Nucl
 
 | File | What it is |
 |---|---|
-| `burst_memory_board/` | KiCad project for the board in the beam (build at least 3). Schematic and PCB are blank for you to draw. |
-| `burst_interface_board/` | KiCad project for the Nucleo-F429ZI shield in the shielded box. Blank schematic and PCB. |
+| `burst_memory_board/` | KiCad project for the board in the beam (build at least 3): schematic, routed PCB, `fab/` order files. |
+| `burst_interface_board/` | KiCad project for the Nucleo-F429ZI shield in the shielded box: schematic, routed PCB, `fab/` order files. |
 | `lib/burst.kicad_sym` | The two symbols KiCad does not ship: the ISSI SRAM and the TPS2553. Both projects already load it as library `burst`. All other parts use KiCad's stock libraries. |
 | `memory_board_connections.csv`, `interface_board_connections.csv` | Every pin of every part and the net it goes to. |
 | `memory_board_bom.csv`, `interface_board_bom.csv` | Parts list with the KiCad symbol and footprint for each reference. |
 
-The projects were made with KiCad 7 and open in KiCad 8 and 9 (KiCad upgrades them on first save).
 
 ## Block diagram
 
