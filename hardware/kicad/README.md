@@ -7,13 +7,15 @@ Both boards are designed: the schematics are drawn, the PCBs are placed and rout
 | Board | Size | Layers | DRC | Order files |
 |---|---|---|---|---|
 | Memory board | 100 × 80 mm, 4 × M3 holes | 2 | 0 errors, 0 unconnected | `burst_memory_board/fab/` |
-| Interface board (Nucleo-144 shield) | 71.5 × 124 mm, follows the morpho headers | 2 | 0 errors, 0 unconnected (1 expected warning, below) | `burst_interface_board/fab/` |
+| Interface board (Nucleo-144 shield) | 71.5 × 120.6 mm, follows the morpho headers and stops short of the Nucleo's RJ45 jack | 2 | 0 errors, 0 unconnected (1 expected warning, below) | `burst_interface_board/fab/` |
 
 - Both schematics were checked pin by pin: the netlist KiCad exports from each matches the connections CSV exactly.
 - Each `fab/` folder holds the Gerber + drill zip for the board maker, a PDF of the schematic, and a pick-and-place file for assembly.
 - Rules: 0.2 mm signal tracks, 0.3 mm supply tracks, 0.18 mm clearance, 0.6/0.3 mm vias, GND poured on both layers. Any standard 2-layer service can make that.
 - The tracks are autorouted (Freerouting). They are electrically complete and pass DRC, but give the layout a look in KiCad before ordering.
 - The interface board's one DRC warning, "footprint does not match library", is on the Nucleo connector footprint (A1). Its courtyard and silkscreen outline were cut down to the two header strips, so that parts can sit on the shield above the Nucleo. Don't "update footprint from library" on A1, or that outline comes back.
+- **The Nucleo-144 comes without morpho headers.** CN11 and CN12 are empty footprints on the NUCLEO-F429ZI (UM1974), so the shield needs 2 × 2×35 male headers (2.54 mm) soldered into the Nucleo and 2 × 2×35 female headers soldered into the shield. Both are through-hole and easy to solder by hand.
+- Every chip pinout was checked against its datasheet: IS61WV204816BLL (ISSI), SN74LV4040A, SN74LV165A, SN74LV595A, TPS2553 and INA226 (TI), and all 24 Nucleo pins against the UM1974 morpho tables. The AP2112K and DS18B20 use KiCad's stock symbols and footprints, which were not checked against a datasheet.
 - The files were saved with KiCad 7. KiCad 8 and 9 open them and upgrade them when you save.
 
 It follows the Option C decision in [`../OPTION_B.md`](../OPTION_B.md): the Nucleo sits in a shielded box 2–3 m from the memory boards, and the memory board keeps the simple counter-and-shift-register design. The RS-422 transceivers of the Option B pin map are gone; everything else in [`../pin_map.csv`](../pin_map.csv) (Nucleo pins, chip roles, shift order) is unchanged.

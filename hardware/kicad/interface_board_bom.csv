@@ -40,3 +40,5 @@ R22,4k7,Device:R,Resistor_SMD:R_0603_1608Metric,I2C pull-up
 R23,4k7,Device:R,Resistor_SMD:R_0603_1608Metric,I2C pull-up
 R24,4k7,Device:R,Resistor_SMD:R_0603_1608Metric,1-Wire pull-up for the DS18B20 on the memory board
 R25,1k,Device:R,Resistor_SMD:R_0603_1608Metric,series protection on the trigger input (PA0)
+HDR1,2x35 male header 2.54mm (x2),-,-,solder into the Nucleo CN11/CN12 morpho footprints (not fitted at the factory)
+HDR2,2x35 female header 2.54mm (x2),-,-,solder into A1 on the shield
