@@ -2389,6 +2389,12 @@
     (stroke (width 0.1) (type default)) (layer "Edge.Cuts") (tstamp 9815d693-7927-450b-914f-3679303f0410))
   (gr_line (start 100 100) (end 200 100)
     (stroke (width 0.1) (type default)) (layer "Edge.Cuts") (tstamp ae929fe2-2814-489e-9c6a-64abc40aabd6))
+  (gr_text "made by Humans on Earth" (at 152 176.5) (layer "F.SilkS") (tstamp 124a32bf-d751-4e1f-982b-208851a09274)
+    (effects (font (size 1.5 1.5) (thickness 0.2)))
+  )
+  (gr_text "you weren't supposed\nto be here" (at 152 118) (layer "F.SilkS") (tstamp f944b980-4de3-44af-9071-47f49a90a80b)
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
 
   (segment (start 188.0714 126.6989) (end 187.7475 126.375) (width 0.2) (layer "F.Cu") (net 1) (tstamp 08726d83-b030-4bc8-b7c8-85b899176a39))
   (segment (start 183.9944 121.2194) (end 184.775 122) (width 0.2) (layer "F.Cu") (net 1) (tstamp 0ab9e46b-670e-45b1-95b0-8a25eadd9958))

@@ -1,0 +1,9 @@
+Item,Designator,Qty,Manufacturer,Manufacturer Part Number,Description,Package,Type
+1,"C1,C2,C3,C4,C5,C6,C7,C8,C9,C10,C14",11,,,Capacitor 100 nF 16 V X7R 10%,0603,SMD
+2,"C11,C12,C13",3,Samsung,CL21A106KAYNNNE,Capacitor 10 uF 25 V X5R 10%,0805,SMD
+3,R1,1,,,Resistor 33 ohm 1%,0603,SMD
+4,"R2,R3,R4,R5,R6,R7",6,,,Resistor 10 kohm 1%,0603,SMD
+5,"U1,U2",2,Texas Instruments,SN74LV4040APWR,12-bit binary counter,TSSOP-16,SMD
+6,"U3,U4",2,Texas Instruments,SN74LV165APWR,8-bit PISO shift register,TSSOP-16,SMD
+7,"U5,U6",2,Texas Instruments,SN74LV595APWR,8-bit SIPO shift register,TSSOP-16,SMD
+8,"U7,U8",2,ISSI,IS61WV204816BLL-10TLI,"32 Mbit SRAM 2M x 16, 10 ns",TSOP-I-48 (12 x 20 mm),SMD
