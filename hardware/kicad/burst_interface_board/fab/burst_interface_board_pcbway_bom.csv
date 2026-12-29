@@ -1,0 +1,14 @@
+Item,Designator,Qty,Manufacturer,Manufacturer Part Number,Description,Package,Type
+1,"C1,C5,C6",3,,,Capacitor 1 uF 16 V X5R 10%,0603,SMD
+2,C2,1,Samsung,CL21A106KAYNNNE,Capacitor 10 uF 25 V X5R 10%,0805,SMD
+3,"C3,C4,C7,C8",4,,,Capacitor 100 nF 16 V X7R 10%,0603,SMD
+4,"R1,R2,R3,R4,R5,R6,R7,R8,R9,R10,R11",11,,,Resistor 33 ohm 1%,0603,SMD
+5,"R12,R13",2,,,Resistor 232 kohm 1%,0603,SMD
+6,"R14,R15",2,Stackpole,CSR0603FKR500,Current sense resistor 0.5 ohm 1% 1/4 W,0603,SMD
+7,"R16,R17",2,,,Resistor 100 kohm 1%,0603,SMD
+8,"R18,R19,R20,R21",4,,,Resistor 10 kohm 1%,0603,SMD
+9,"R22,R23,R24",3,,,Resistor 4.7 kohm 1%,0603,SMD
+10,R25,1,,,Resistor 1 kohm 1%,0603,SMD
+11,U1,1,Diodes Inc,AP2112K-3.3TRG1,3.3 V 600 mA LDO,SOT-23-5,SMD
+12,"U2,U3",2,Texas Instruments,TPS2553DBVR,Adjustable current-limited load switch,SOT-23-6,SMD
+13,"U4,U5",2,Texas Instruments,INA226AIDGSR,I2C current/power monitor,VSSOP-10,SMD
