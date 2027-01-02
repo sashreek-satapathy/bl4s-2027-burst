@@ -105,11 +105,20 @@ def run_data(rng, chips, n_pulses, mean_size):
 
 def failures(win, cid, addr, bit, scheme, mask=0):
     """Codewords holding 2+ flips within one readout window."""
+    win = np.asarray(win, dtype=np.int64)
+    cid = np.asarray(cid, dtype=np.int64)
+    addr = np.asarray(addr, dtype=np.int64)
+    bit = np.asarray(bit, dtype=np.int64)
+    if win.size == 0:
+        return 0
     if scheme == "word":
         key = addr
     else:                                       # stride: zero the 4 grouping bits
         key = ((addr & ~mask) << BIT_BITS) | bit
-    key = (win.astype(np.int64) << 30 | cid.astype(np.int64) << 26) * (1 << 26) + key
+    assert np.all((key >= 0) & (key < (1 << 26))), "key out of 26-bit range"
+    assert np.all((cid >= 0) & (cid < (1 << 4))), "cid out of 4-bit range"
+    assert np.all((win >= 0) & (win < (1 << 33))), "win out of 33-bit range"
+    key = (win << 30) | (cid << 26) | key
     _, cnt = np.unique(key, return_counts=True)
     return int(np.sum(cnt >= 2))
 
