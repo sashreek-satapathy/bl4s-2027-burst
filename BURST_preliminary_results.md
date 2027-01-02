@@ -177,13 +177,13 @@ Logan then found the chip's full neutron response in the same paper: measured va
 
 **Accumulated independent flips never break the code at these rates.** With 0.31 flips per chip per readout, the expected number of codewords hit twice in a whole 2,000-flip run is 1.5e-04. Even with no rewriting at all it is 0.48. So scrubbing, adaptive or not, has nothing to fix at CLEAR: every codeword failure we see will come from a burst. Section 5's adaptive-scrubbing result only applies at flip densities hundreds of times higher than this experiment reaches.
 
-**Which bits share a codeword decides everything.** Failures per 1,000 flips (chance level about 0.02):
+**Which bits share a codeword decides everything.** Failures per 1,000 flips (chance level ~0.0001, matching the independent-error rate above):
 
 | Codeword | Word bits side by side, mean cluster 1.05 / 1.2 | Word bits 512 columns apart, 1.05 / 1.2 |
 |---|---|---|
-| One memory word | 10.6 / 33.5 | 0.02 / 0.02 |
-| Same bit in 16 words, 4 address bits picked blind | 1.3 / 5.5 | 2.8 / 10.4 |
-| Same bit in 16 words, address bits learned from the first 1,000 flips | 0.01 / 0.01 | 0.03 / 0.02 |
+| One memory word | 10.6 / 33.5 | 0.00 / 0.00 |
+| Same bit in 16 words, 4 address bits picked blind | 1.2 / 5.5 | 2.8 / 10.3 |
+| Same bit in 16 words, address bits learned from the first 1,000 flips | 0.00 / 0.00 | 0.004 / 0.00 |
 
 ![decoder on the real chip](burst_sim/figures/fig11_decoder_real_chip.png)
 
